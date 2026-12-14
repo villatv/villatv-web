@@ -43,4 +43,66 @@
       { "nombre": "U11", "anios": [2016, 2017, 2018] },
       { "nombre": "U12", "anios": [2015] },
       { "nombre": "U14", "anios": [2013, 2014] },
-      { "nombre": "U16", "anios
+      { "nombre": "U16", "anios": [2011, 2012] },
+      { "nombre": "U18", "anios": [2009, 2010] },
+      { "nombre": "U20", "anios": [2007, 2008] }
+    ],
+    "horarios": [],
+    "direccion": "Galicia 1673",
+    "contactos": [
+      { "etiqueta": "Consultas", "telefono": "59891923053", "mostrar": "091 923 053" }
+    ],
+    "nota": "Escribí por WhatsApp para consultar días, horarios y modalidad de prueba."
+  },
+  {
+    "id": "nacional-gen",
+    "club": "Nacional",
+    "rama": "Ambos",
+    "categorias": [
+      { "nombre": "Generaciones 2013 y 2014", "anios": [2013, 2014] },
+      { "nombre": "Generaciones 2015, 2016 y 2017", "anios": [2015, 2016, 2017] }
+    ],
+    "horarios": [
+      "2013 y 2014: Martes y Jueves 19:00 hs",
+      "2015, 2016 y 2017: Lunes y Jueves 18:00 hs"
+    ],
+    "direccion": "Polideportivo Gran Parque Central (Comandante Braga 2663)",
+    "contactos": [],
+    "nota": "Completar el formulario de preinscripción que figura en la publicación del club."
+  },
+  {
+    "id": "miramar-u14-u16",
+    "club": "Miramar",
+    "rama": "Ambos",
+    "categorias": [
+      { "nombre": "U14", "anios": [] },
+      { "nombre": "U16", "anios": [] }
+    ],
+    "horarios": [
+      "Lunes: 16:00 hs",
+      "Martes: 16:30 hs",
+      "Miércoles: 19:15 hs"
+    ],
+    "direccion": "",
+    "contactos": [],
+    "nota": "Convocatoria para competir en Serie 5 en 2027. (Años de nacimiento no especificados en el afiche)."
+  },
+  {
+    "id": "atenas-fem",
+    "club": "Atenas",
+    "rama": "Femenino",
+    "categorias": [
+      { "nombre": "U12", "anios": [2015, 2016, 2017, 2018, 2019] },
+      { "nombre": "U14", "anios": [2013, 2014] },
+      { "nombre": "U16", "anios": [2011, 2012] },
+      { "nombre": "U19", "anios": [2008, 2009, 2010] },
+      { "nombre": "Generación 2020", "anios": [2020] }
+    ],
+    "horarios": [],
+    "direccion": "José Bado 3186",
+    "contactos": [
+      { "etiqueta": "Contacto", "telefono": "59898236736", "mostrar": "098 236 736" }
+    ],
+    "nota": "Presentará todas las categorías femeninas en 2027. No requiere experiencia previa."
+  }
+]
