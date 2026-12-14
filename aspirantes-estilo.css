@@ -1,0 +1,273 @@
+/* ==========================================
+   ESTILOS ESPECÍFICOS: ASPIRANTES
+   ========================================== */
+
+.filtros-box {
+    background: var(--gris-oscuro);
+    border: 1px solid var(--gris-borde);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    align-items: end;
+    text-align: left;
+}
+
+.filtro-grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.filtro-grupo label {
+    font-size: 0.8em;
+    color: var(--gris-texto);
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.filtro-grupo select {
+    background-color: var(--negro-fondo);
+    color: var(--blanco);
+    border: 1px solid var(--gris-borde);
+    padding: 10px 12px;
+    border-radius: 6px;
+    font-size: 0.95em;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.filtro-grupo select:focus {
+    outline: none;
+    border-color: var(--rojo-villa);
+}
+
+.btn-limpiar {
+    background-color: transparent;
+    color: var(--gris-texto);
+    border: 1px solid var(--gris-borde);
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-size: 0.9em;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-family: inherit;
+}
+
+.btn-limpiar:hover {
+    color: var(--blanco);
+    border-color: var(--rojo-villa);
+}
+
+.contador-resultados {
+    font-size: 0.85em;
+    color: var(--gris-texto);
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+/* Grilla de tarjetas de clubes */
+.aspirantes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+    gap: 20px;
+}
+
+.club-card {
+    background: var(--gris-oscuro);
+    border: 1px solid var(--gris-borde);
+    border-left: 5px solid var(--rojo-villa);
+    border-radius: 8px;
+    padding: 22px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s ease;
+}
+
+.club-card:hover {
+    transform: translateY(-3px);
+}
+
+.club-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+    border-bottom: 1px solid var(--gris-borde);
+    padding-bottom: 12px;
+    margin-bottom: 15px;
+}
+
+.club-nombre {
+    margin: 0;
+    font-size: 1.4em;
+    color: var(--blanco);
+    text-align: left;
+}
+
+.badge-rama {
+    font-size: 0.72em;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+.rama-femenino {
+    background: rgba(204, 56, 56, 0.2);
+    color: #ff7b7b;
+    border: 1px solid var(--rojo-villa);
+}
+
+.rama-masculino {
+    background: #252525;
+    color: #ddd;
+    border: 1px solid #444;
+}
+
+.rama-ambos {
+    background: #222;
+    color: var(--blanco);
+    border: 1px solid var(--gris-texto);
+}
+
+.club-seccion {
+    margin-bottom: 14px;
+}
+
+.club-etiqueta {
+    display: block;
+    font-size: 0.75em;
+    color: var(--gris-texto);
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.categorias-lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.cat-pill {
+    background: var(--negro-fondo);
+    border: 1px solid var(--gris-borde);
+    color: #eee;
+    font-size: 0.82em;
+    padding: 4px 9px;
+    border-radius: 4px;
+}
+
+.cat-pill strong {
+    color: var(--rojo-villa);
+}
+
+.cat-pill.destacada {
+    border-color: var(--rojo-villa);
+    background: rgba(204, 56, 56, 0.15);
+}
+
+.horarios-lista {
+    margin: 0;
+    padding-left: 18px;
+    font-size: 0.9em;
+    color: #ddd;
+    line-height: 1.5;
+}
+
+.dato-texto {
+    margin: 0;
+    font-size: 0.9em;
+    color: #ddd;
+    text-align: left;
+    text-align-last: left;
+}
+
+.link-mapa {
+    color: #ddd;
+    text-decoration: none;
+    border-bottom: 1px dashed var(--gris-texto);
+}
+
+.link-mapa:hover {
+    color: var(--rojo-villa);
+    border-bottom-color: var(--rojo-villa);
+}
+
+.club-nota {
+    background: rgba(255, 255, 255, 0.03);
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 0.85em;
+    color: #bbb;
+    margin-bottom: 15px;
+    text-align: left;
+    text-align-last: left;
+}
+
+.club-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 10px;
+}
+
+.btn-card-wsap {
+    flex: 1;
+    min-width: 140px;
+    background: #25d366;
+    color: var(--blanco) !important;
+    text-align: center;
+    padding: 10px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.85em;
+    transition: opacity 0.2s;
+}
+
+.btn-card-wsap:hover {
+    opacity: 0.9;
+}
+
+.btn-card-sec {
+    flex: 1;
+    min-width: 140px;
+    background: var(--gris-borde);
+    color: var(--blanco) !important;
+    text-align: center;
+    padding: 10px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.85em;
+    transition: background 0.2s;
+}
+
+.btn-card-sec:hover {
+    background: var(--rojo-villa);
+}
+
+.sin-resultados {
+    grid-column: 1 / -1;
+    background: var(--gris-oscuro);
+    border: 1px solid var(--gris-borde);
+    padding: 30px;
+    border-radius: 8px;
+    color: var(--gris-texto);
+}
+
+@media (max-width: 500px) {
+    .aspirantes-grid {
+        grid-template-columns: 1fr;
+    }
+}
