@@ -1,25 +1,42 @@
 [
   {
-    "id": "welcome-fem",
-    "club": "Welcome",
+    "id": "25-de-agosto-femenino",
+    "club": "25 de Agosto",
     "rama": "Femenino",
     "categorias": [
-      { "nombre": "U16", "anios": [2011, 2012, 2013] }
+      { "nombre": "U12", "anios": [2015, 2016, 2017, 2018, 2019] },
+      { "nombre": "U14", "anios": [2014, 2013] },
+      { "nombre": "U16", "anios": [2012, 2011] },
+      { "nombre": "U19", "anios": [2010, 2009, 2008] }
     ],
-    "horarios": [
-      "Lunes: 16:00 hs",
-      "Jueves: 18:00 hs",
-      "Viernes: 17:00 hs"
-    ],
-    "direccion": "Emilio Frugoni 924",
+    "horarios": [],
+    "direccion": "José Bado 3186 (Villa Dolores)",
     "contactos": [
-      { "etiqueta": "Coordinador", "telefono": "59895746001", "mostrar": "095 746 001" },
-      { "etiqueta": "Club Welcome", "telefono": "59892934924", "mostrar": "092 934 924" }
+      { "etiqueta": "Contacto", "telefono": "59898236736", "mostrar": "098 236 736" }
     ],
-    "nota": "Ya podés comenzar a entrenar directamente en los horarios indicados."
+    "instagram": "https://www.instagram.com/p/DfAa6g9PghK/",
+    "formulario": "",
+    "nota": ""
   },
   {
-    "id": "cordon-fem",
+    "id": "atenas-femenino",
+    "club": "Atenas",
+    "rama": "Femenino",
+    "categorias": [
+      { "nombre": "U12", "anios": [2020, 2019, 2018, 2017, 2016, 2015] },
+      { "nombre": "U14", "anios": [2014, 2013] },
+      { "nombre": "U16", "anios": [2012, 2011] },
+      { "nombre": "U19", "anios": [2010, 2009, 2008] }
+    ],
+    "horarios": [],
+    "direccion": "Cebollati 1434 (Palermo)",
+    "contactos": [],
+    "instagram": "",
+    "formulario": "",
+    "nota": "Teléfono de contacto a confirmar."
+  },
+  {
+    "id": "cordon-femenino",
     "club": "Cordón",
     "rama": "Femenino",
     "categorias": [
@@ -29,14 +46,16 @@
       { "nombre": "U19", "anios": [2008, 2009, 2010] }
     ],
     "horarios": [],
-    "direccion": "Galicia 1673",
+    "direccion": "Galicia 1673 (Cordón)",
     "contactos": [
-      { "etiqueta": "Consultas", "telefono": "59891923053", "mostrar": "091 923 053" }
+      { "etiqueta": "Contacto", "telefono": "59891923053", "mostrar": "091 923 053" }
     ],
-    "nota": "Escribí por WhatsApp para consultar días, horarios y modalidad de prueba."
+    "instagram": "",
+    "formulario": "",
+    "nota": ""
   },
   {
-    "id": "cordon-masc",
+    "id": "cordon-masculino",
     "club": "Cordón",
     "rama": "Masculino",
     "categorias": [
@@ -48,61 +67,539 @@
       { "nombre": "U20", "anios": [2007, 2008] }
     ],
     "horarios": [],
-    "direccion": "Galicia 1673",
+    "direccion": "Galicia 1673 (Cordón)",
     "contactos": [
-      { "etiqueta": "Consultas", "telefono": "59891923053", "mostrar": "091 923 053" }
+      { "etiqueta": "Contacto", "telefono": "59891923053", "mostrar": "091 923 053" }
     ],
-    "nota": "Escribí por WhatsApp para consultar días, horarios y modalidad de prueba."
+    "instagram": "",
+    "formulario": "",
+    "nota": ""
   },
   {
-    "id": "nacional-gen",
-    "club": "Nacional",
-    "rama": "Ambos",
+    "id": "defensor-sporting-femenino",
+    "club": "Defensor Sporting",
+    "rama": "Femenino",
     "categorias": [
-      { "nombre": "Generaciones 2013 y 2014", "anios": [2013, 2014] },
-      { "nombre": "Generaciones 2015, 2016 y 2017", "anios": [2015, 2016, 2017] }
+      { "nombre": "U12", "anios": [2015] },
+      { "nombre": "U14", "anios": [2013, 2014] },
+      { "nombre": "U16", "anios": [2011, 2012] }
     ],
-    "horarios": [
-      "2013 y 2014: Martes y Jueves 19:00 hs",
-      "2015, 2016 y 2017: Lunes y Jueves 18:00 hs"
+    "horarios": [],
+    "direccion": "Jaime Zudañez 2537 (Punta Carretas)",
+    "contactos": [
+      { "etiqueta": "Contacto", "telefono": "59891302534", "mostrar": "091 302 534" }
     ],
-    "direccion": "Polideportivo Gran Parque Central (Comandante Braga 2663)",
-    "contactos": [],
-    "nota": "Completar el formulario de preinscripción que figura en la publicación del club."
+    "instagram": "https://www.instagram.com/p/Dg83xKcqk0D/",
+    "formulario": "https://docs.google.com/forms/d/e/1FAIpQLScQw6a98ybTYaZCN75SlYHeHne6aEDe3kmTUOufTUVHFd2Prw/viewform?vc=0&c=0&w=1&flr=0",
+    "nota": ""
   },
   {
-    "id": "miramar-u14-u16",
-    "club": "Miramar",
-    "rama": "Ambos",
+    "id": "defensor-sporting-masculino",
+    "club": "Defensor Sporting",
+    "rama": "Masculino",
     "categorias": [
-      { "nombre": "U14", "anios": [] },
-      { "nombre": "U16", "anios": [] }
+      { "nombre": "U12", "anios": [2015] },
+      { "nombre": "U14", "anios": [2013, 2014] },
+      { "nombre": "U16", "anios": [2011, 2012] },
+      { "nombre": "U18", "anios": [2009, 2010] }
     ],
-    "horarios": [
-      "Lunes: 16:00 hs",
-      "Martes: 16:30 hs",
-      "Miércoles: 19:15 hs"
+    "horarios": [],
+    "direccion": "Jaime Zudañez 2537 (Punta Carretas)",
+    "contactos": [
+      { "etiqueta": "Contacto", "telefono": "59891302534", "mostrar": "091 302 534" }
     ],
-    "direccion": "",
-    "contactos": [],
-    "nota": "Convocatoria para competir en Serie 5 en 2027. (Años de nacimiento no especificados en el afiche)."
+    "instagram": "https://www.instagram.com/p/Dg6QRFYKHjF/",
+    "formulario": "https://docs.google.com/forms/d/e/1FAIpQLScQw6a98ybTYaZCN75SlYHeHne6aEDe3kmTUOufTUVHFd2Prw/viewform?vc=0&c=0&w=1&flr=0",
+    "nota": "Inicio 11 de Enero."
   },
   {
-    "id": "atenas-fem",
-    "club": "Atenas",
+    "id": "defensores-de-maronas-femenino",
+    "club": "Defensores de Maroñas",
     "rama": "Femenino",
     "categorias": [
       { "nombre": "U12", "anios": [2015, 2016, 2017, 2018, 2019] },
       { "nombre": "U14", "anios": [2013, 2014] },
       { "nombre": "U16", "anios": [2011, 2012] },
-      { "nombre": "U19", "anios": [2008, 2009, 2010] },
-      { "nombre": "Generación 2020", "anios": [2020] }
+      { "nombre": "U19", "anios": [2008, 2009, 2010] }
     ],
     "horarios": [],
-    "direccion": "José Bado 3186",
+    "direccion": "Av. José Belloni 3283 (Maroñas)",
     "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59898236736", "mostrar": "098 236 736" }
+      { "etiqueta": "Contacto", "telefono": "59896437007", "mostrar": "096 437 007" }
     ],
-    "nota": "Presentará todas las categorías femeninas en 2027. No requiere experiencia previa."
+    "instagram": "",
+    "formulario": "",
+    "nota": ""
+  },
+  {
+    "id": "defensores-de-maronas-masculino",
+    "club": "Defensores de Maroñas",
+    "rama": "Masculino",
+    "categorias": [
+      { "nombre": "U11", "anios": [2016, 2017, 2018] },
+      { "nombre": "U12", "anios": [2015] },
+      { "nombre": "U14", "anios": [2013, 2014] },
+      { "nombre": "U16", "anios": [2011, 2012] },
+      { "nombre": "U18", "anios": [2009, 2010] },
+      { "nombre": "U20", "anios": [2007, 2008] }
+    ],
+    "horarios": [],
+    "direccion": "Av. José Belloni 3283 (Maroñas)",
+    "contactos": [
+      { "etiqueta": "Contacto", "telefono": "59896437007", "mostrar": "096 437 007" }
+    ],
+    "instagram": "",
+    "formulario": "",
+    "nota": ""
+  },
+  {
+    "id": "goes-masculino",
+    "club": "Goes",
+    "rama": "Masculino",
+    "categorias": [
+      { "nombre": "U11", "anios": [2016, 2017, 2018] },
+      { "nombre": "U12", "anios": [2015] },
+      { "nombre": "U14", "anios": [2013, 2014] },
+      { "nombre": "U16", "anios": [2011, 2012] },
+      { "nombre": "U18", "anios": [2009, 2010] },
+      { "nombre": "U20", "anios": [2007, 2008] }
+    ],
+    "horarios": [],
+    "direccion": "Vilardebo 1931 (Goes)",
+    "contactos": [
+      { "etiqueta": "Contacto", "telefono": "59898010434", "mostrar": "098 010 434" }
+    ],
+    "instagram": "https://www.instagram.com/p/DgqaW6xkwPA/",
+    "formulario": "",
+    "nota": ""
+  },
+  {
+    "id": "hebraica-macabi-masculino",
+    "club": "Hebraica Macabi",
+    "rama": "Masculino",
+    "categorias": [
+      { "nombre": "U11", "anios": [2016, 2017] },
+      { "nombre": "U12", "anios": [2015] },
+      { "nombre": "U14", "anios": [2013, 2014] },
+      { "nombre": "U16", "anios": [2011, 2012] },
+      { "nombre": "U18", "anios": [2009, 2010] },
+      { "nombre": "U20", "anios": [2007, 2008] }
+    ],
+    "horarios": [],
+    "direccion": "Camacuá 623 (Ciudad Vieja)",
+    "contactos": [
+      { "etiqueta": "Contacto", "telefono": "59895939826", "mostrar": "095 939 826" }
+    ],
+    "instagram": "https://www.instagram.com/p/DgtEdV3B6S4/",
+    "formulario": "",
+    "nota": ""
+  },
+  {
+    "id": "juventud-femenino",
+    "club": "Juventud",
+    "rama": "Femenino",
+    "categorias": [],
+    "horarios": [],
+    "direccion": "",
+    "contactos": [
+      { "etiqueta": "Contacto", "telefono": "59891448936", "mostrar": "091 448 936" }
+    ],
+    "instagram": "https://www.instagram.com/p/Dg8DJwyR8QU/",
+    "formulario": "",
+    "nota": "Categorías y dirección a confirmar en la publicación o por contacto."
+  },
+  {
+    "id": "juventud-masculino",
+    "club": "Juventud",
+    "rama": "Masculino",
+    "categorias": [],
+    "horarios": [],
+    "direccion": "",
+    "contactos": [
+      { "etiqueta": "Contacto", "telefono": "59891448936", "mostrar": "091 448 936" }
+    ],
+    "instagram": "https://www.instagram.com/p/Dg8DJwyR8QU/",
+    "formulario": "",
+    "nota": "Categorías y dirección a confirmar en la publicación o por contacto."
+  },
+  {
+    "id": "marne-femenino",
+    "club": "Marne",
+    "rama": "Femenino",
+    "categorias": [
+      { "nombre": "U12", "anios": [2015, 2016, 2017, 2018, 2019] },
+      { "nombre": "U14", "anios": [2013, 2014] },
+      { "nombre": "U16", "anios": [2011, 2012] },
+      { "nombre": "U19", "anios": [2008, 2009, 2010] }
+    ],
+    "horarios": [],
+    "direccion": "Marne 3411 (Nuevo Centro Shopping / Mercado Modelo)",
+    "contactos": [
+      { "etiqueta": "Contacto", "telefono": "59899059884", "mostrar": "099 059 884" }
+    ],
+    "instagram": "https://www.instagram.com/p/Dgr_BiQSEpj/",
+    "formulario": "",
+    "nota": ""
+  },
+  {
+    "id": "marne-masculino",
+    "club": "Marne",
+    "rama": "Masculino",
+    "categorias": [
+      { "nombre": "U12", "anios": [2015] },
+      { "nombre": "U14", "anios": [2013, 2014] },
+      { "nombre": "U16", "anios": [2011, 2012] },
+      { "nombre": "U18", "anios": [2009, 2010] },
+      { "nombre": "U20", "anios": [2007, 2008] }
+    ],
+    "horarios": [],
+    "direccion": "Marne 3411 (Nuevo Centro Shopping / Mercado Modelo)",
+    "contactos": [
+      { "etiqueta": "Contacto", "telefono": "59899059884", "mostrar": "099 059 884" }
+    ],
+    "instagram": "https://www.instagram.com/p/Dgr_BiQSEpj/",
+    "formulario": "",
+    "nota": ""
+  },
+  {
+    "id": "miramar-masculino",
+    "club": "Miramar",
+    "rama": "Masculino",
+    "categorias": [
+      { "nombre": "U14", "anios": [2013, 2014] },
+      { "nombre": "U16", "anios": [2011, 2012] },
+      { "nombre": "U18", "anios": [2009, 2010] },
+      { "nombre": "U20", "anios": [2007, 2008] }
+    ],
+    "horarios": [],
+    "direccion": "Santiago Gadea 3537 (Buceo)",
+    "contactos": [
+      { "etiqueta": "Contacto", "telefono": "59898474909", "mostrar": "098 474 909" }
+    ],
+    "instagram": "",
+    "formulario": "",
+    "nota": ""
+  },
+  {
+    "id": "miramar-mixto",
+    "club": "Miramar",
+    "rama": "Mixto",
+    "categorias": [
+      { "nombre": "Escuelita", "anios": [2019, 2020, 2021, 2022] },
+      { "nombre": "U11", "anios": [2016, 2017, 2018] },
+      { "nombre": "U12", "anios": [2015] }
+    ],
+    "horarios": [],
+    "direccion": "Santiago Gadea 3537 (Buceo)",
+    "contactos": [
+      { "etiqueta": "Contacto", "telefono": "59898474909", "mostrar": "098 474 909" }
+    ],
+    "instagram": "",
+    "formulario": "",
+    "nota": ""
+  },
+  {
+    "id": "montevideo-bbc-masculino",
+    "club": "Montevideo BBC",
+    "rama": "Masculino",
+    "categorias": [
+      { "nombre": "U12", "anios": [2015] },
+      { "nombre": "U14", "anios": [2013, 2014] },
+      { "nombre": "U16", "anios": [2011, 2012] },
+      { "nombre": "U18", "anios": [2009, 2010] },
+      { "nombre": "U20", "anios": [2007, 2008] }
+    ],
+    "horarios": [],
+    "direccion": "Porongos 2203 (Mercado Agrícola)",
+    "contactos": [
+      { "etiqueta": "Contacto", "telefono": "59894938067", "mostrar": "094 938 067" }
+    ],
+    "instagram": "https://www.instagram.com/p/Dfk-ckcFb9M/",
+    "formulario": "",
+    "nota": ""
+  },
+  {
+    "id": "nacional-masculino",
+    "club": "Nacional",
+    "rama": "Masculino",
+    "categorias": [
+      { "nombre": "U12", "anios": [2015, 2016, 2017] },
+      { "nombre": "U14", "anios": [2013, 2014] }
+    ],
+    "horarios": [],
+    "direccion": "Comandante Braga 2663 (La Blanqueada)",
+    "contactos": [],
+    "instagram": "https://www.instagram.com/p/DgWGHUxxTOt/",
+    "formulario": "https://docs.google.com/forms/d/e/1FAIpQLSdromkROVn4Qd88a0pbD4wOBcETcwX1CC3GsLamw0TOePhc2w/viewform",
+    "nota": ""
+  },
+  {
+    "id": "olivol-mundial-femenino",
+    "club": "Olivol Mundial",
+    "rama": "Femenino",
+    "categorias": [
+      { "nombre": "U12", "anios": [2015, 2016] },
+      { "nombre": "U14", "anios": [2013, 2014] },
+      { "nombre": "U16", "anios": [2011, 2012] },
+      { "nombre": "U19", "anios": [2008, 2009, 2010] }
+    ],
+    "horarios": [],
+    "direccion": "Av. Millan 2843 (Reducto)",
+    "contactos": [
+      { "etiqueta": "Contacto", "telefono": "59895782316", "mostrar": "095 782 316" }
+    ],
+    "instagram": "https://www.instagram.com/p/DgnZUt3J7H9/",
+    "formulario": "",
+    "nota": ""
+  },
+  {
+    "id": "reducto-masculino",
+    "club": "Reducto",
+    "rama": "Masculino",
+    "categorias": [
+      { "nombre": "U12", "anios": [2015] },
+      { "nombre": "U14", "anios": [2013, 2014] },
+      { "nombre": "U16", "anios": [2011, 2012] },
+      { "nombre": "U18", "anios": [2009, 2010] },
+      { "nombre": "U20", "anios": [2007, 2008] }
+    ],
+    "horarios": [],
+    "direccion": "",
+    "contactos": [
+      { "etiqueta": "Contacto", "telefono": "59899597675", "mostrar": "099 597 675" }
+    ],
+    "instagram": "",
+    "formulario": "",
+    "nota": "Dirección a confirmar."
+  },
+  {
+    "id": "san-telmo-rapido-sport-masculino",
+    "club": "San Telmo Rápido Sport",
+    "rama": "Masculino",
+    "categorias": [
+      { "nombre": "U12", "anios": [2015] },
+      { "nombre": "U14", "anios": [2013, 2014] },
+      { "nombre": "U16", "anios": [2011, 2012] },
+      { "nombre": "U18", "anios": [2009, 2010] },
+      { "nombre": "U20", "anios": [2007, 2008] }
+    ],
+    "horarios": [],
+    "direccion": "Cardal 3313",
+    "contactos": [
+      { "etiqueta": "Contacto", "telefono": "59898600148", "mostrar": "098 600 148" }
+    ],
+    "instagram": "https://www.instagram.com/p/DfkRUFGNtuZ/",
+    "formulario": "",
+    "nota": ""
+  },
+  {
+    "id": "san-telmo-rapido-sport-mixto",
+    "club": "San Telmo Rápido Sport",
+    "rama": "Mixto",
+    "categorias": [
+      { "nombre": "De 6 a 11 años", "anios": [2016, 2017, 2018, 2019, 2020, 2021] }
+    ],
+    "horarios": [],
+    "direccion": "Cardal 3313",
+    "contactos": [
+      { "etiqueta": "Contacto", "telefono": "59898600148", "mostrar": "098 600 148" }
+    ],
+    "instagram": "https://www.instagram.com/p/DeM6vyqt_vd/",
+    "formulario": "",
+    "nota": ""
+  },
+  {
+    "id": "tabare-femenino",
+    "club": "Tabaré",
+    "rama": "Femenino",
+    "categorias": [
+      { "nombre": "U12", "anios": [2015, 2016] },
+      { "nombre": "U14", "anios": [2013, 2014] },
+      { "nombre": "U16", "anios": [2011, 2012] },
+      { "nombre": "U19", "anios": [2008, 2009, 2010] }
+    ],
+    "horarios": [],
+    "direccion": "Brito del Pino 1534 (Parque Batlle)",
+    "contactos": [
+      { "etiqueta": "Contacto", "telefono": "59891342354", "mostrar": "091 342 354" }
+    ],
+    "instagram": "https://www.instagram.com/p/Dg0VJ9pxmm3/",
+    "formulario": "",
+    "nota": ""
+  },
+  {
+    "id": "tabare-masculino",
+    "club": "Tabaré",
+    "rama": "Masculino",
+    "categorias": [
+      { "nombre": "U11", "anios": [2016, 2017, 2018] },
+      { "nombre": "U12", "anios": [2015] },
+      { "nombre": "U14", "anios": [2013, 2014] },
+      { "nombre": "U16", "anios": [2011, 2012] },
+      { "nombre": "U18", "anios": [2009, 2010] },
+      { "nombre": "U20", "anios": [2007, 2008] }
+    ],
+    "horarios": [],
+    "direccion": "Brito del Pino 1534 (Parque Batlle)",
+    "contactos": [
+      { "etiqueta": "Contacto", "telefono": "59891342354", "mostrar": "091 342 354" }
+    ],
+    "instagram": "https://www.instagram.com/p/Dg0VJ9pxmm3/",
+    "formulario": "",
+    "nota": "En el TXT figura un bloque Mixto con '?????' pendiente de confirmar."
+  },
+  {
+    "id": "trouville-femenino",
+    "club": "Trouville",
+    "rama": "Femenino",
+    "categorias": [
+      { "nombre": "U12", "anios": [2015, 2016] },
+      { "nombre": "U14", "anios": [2013, 2014] }
+    ],
+    "horarios": [],
+    "direccion": "Chucarro 1031",
+    "contactos": [],
+    "instagram": "https://www.instagram.com/p/Dgvr_UJsiIM/",
+    "formulario": "",
+    "nota": ""
+  },
+  {
+    "id": "verdirrojo-femenino",
+    "club": "Verdirrojo",
+    "rama": "Femenino",
+    "categorias": [
+      { "nombre": "U12", "anios": [2015, 2016] },
+      { "nombre": "U14", "anios": [2014, 2013] },
+      { "nombre": "U16", "anios": [2012, 2011] }
+    ],
+    "horarios": [],
+    "direccion": "Prusia 1617 (Cerro)",
+    "contactos": [],
+    "instagram": "",
+    "formulario": "",
+    "nota": "Teléfono de contacto a confirmar."
+  },
+  {
+    "id": "verdirrojo-masculino",
+    "club": "Verdirrojo",
+    "rama": "Masculino",
+    "categorias": [
+      { "nombre": "U14", "anios": [2013, 2014] },
+      { "nombre": "U16", "anios": [2011, 2012] },
+      { "nombre": "U18", "anios": [2009, 2010] },
+      { "nombre": "U20", "anios": [2007, 2008] }
+    ],
+    "horarios": [],
+    "direccion": "Prusia 1617 (Cerro)",
+    "contactos": [],
+    "instagram": "",
+    "formulario": "",
+    "nota": "Teléfono de contacto a confirmar."
+  },
+  {
+    "id": "welcome-femenino",
+    "club": "Welcome",
+    "rama": "Femenino",
+    "categorias": [
+      { "nombre": "U16", "anios": [2011, 2012, 2013] }
+    ],
+    "horarios": [],
+    "direccion": "Emilio Frugoni 934 (Palermo)",
+    "contactos": [
+      { "etiqueta": "Contacto", "telefono": "59895746001", "mostrar": "095 746 001" }
+    ],
+    "instagram": "https://www.instagram.com/p/DgGf-XNDL9Q/",
+    "formulario": "",
+    "nota": ""
+  },
+  {
+    "id": "welcome-masculino",
+    "club": "Welcome",
+    "rama": "Masculino",
+    "categorias": [
+      { "nombre": "U16", "anios": [2011, 2012] },
+      { "nombre": "U18", "anios": [2009, 2010] },
+      { "nombre": "U20", "anios": [2007, 2008] }
+    ],
+    "horarios": [],
+    "direccion": "Emilio Frugoni 934 (Palermo)",
+    "contactos": [
+      { "etiqueta": "Contacto", "telefono": "59892934924", "mostrar": "092 934 924" }
+    ],
+    "instagram": "",
+    "formulario": "",
+    "nota": ""
+  },
+  {
+    "id": "welcome-mixto",
+    "club": "Welcome",
+    "rama": "Mixto",
+    "categorias": [
+      { "nombre": "U11", "anios": [2016, 2017, 2018] },
+      { "nombre": "U12", "anios": [2015] },
+      { "nombre": "U14", "anios": [2013, 2014] }
+    ],
+    "horarios": [],
+    "direccion": "Emilio Frugoni 934 (Palermo)",
+    "contactos": [
+      { "etiqueta": "Contacto", "telefono": "59892934924", "mostrar": "092 934 924" }
+    ],
+    "instagram": "https://www.instagram.com/p/Db6VPz4hzYo/",
+    "formulario": "",
+    "nota": ""
+  },
+  {
+    "id": "yale-femenino",
+    "club": "Yale",
+    "rama": "Femenino",
+    "categorias": [
+      { "nombre": "U14", "anios": [2013, 2014] },
+      { "nombre": "U16", "anios": [2011, 2012] },
+      { "nombre": "U19", "anios": [2008, 2009, 2010] }
+    ],
+    "horarios": [],
+    "direccion": "Gustavo Gallinal 1989 (Jacinto Vera)",
+    "contactos": [
+      { "etiqueta": "Contacto", "telefono": "59898586919", "mostrar": "098 586 919" }
+    ],
+    "instagram": "https://www.instagram.com/p/DeNumyfuU9B/",
+    "formulario": "",
+    "nota": ""
+  },
+  {
+    "id": "yale-masculino",
+    "club": "Yale",
+    "rama": "Masculino",
+    "categorias": [
+      { "nombre": "U14", "anios": [2013, 2014] },
+      { "nombre": "U16", "anios": [2011, 2012] },
+      { "nombre": "U18", "anios": [2009, 2010] },
+      { "nombre": "U20", "anios": [2007, 2008] }
+    ],
+    "horarios": [],
+    "direccion": "Gustavo Gallinal 1989 (Jacinto Vera)",
+    "contactos": [
+      { "etiqueta": "Contacto", "telefono": "59898586919", "mostrar": "098 586 919" }
+    ],
+    "instagram": "https://www.instagram.com/p/DeNumyfuU9B/",
+    "formulario": "",
+    "nota": ""
+  },
+  {
+    "id": "yale-mixto",
+    "club": "Yale",
+    "rama": "Mixto",
+    "categorias": [
+      { "nombre": "U11", "anios": [2016, 2017, 2018] },
+      { "nombre": "U12", "anios": [2015] }
+    ],
+    "horarios": [],
+    "direccion": "Gustavo Gallinal 1989 (Jacinto Vera)",
+    "contactos": [
+      { "etiqueta": "Contacto", "telefono": "59898586919", "mostrar": "098 586 919" }
+    ],
+    "instagram": "https://www.instagram.com/p/DeNumyfuU9B/",
+    "formulario": "",
+    "nota": ""
   }
 ]
