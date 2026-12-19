@@ -617,3 +617,4 @@ if (typeof document !== "undefined") iniciar();
 if (typeof module !== "undefined") module.exports = {
     evaluarCategoria, buscarClubes, estadoResultado, contactosInstagram, datosEdad
 };
+ 
