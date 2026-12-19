@@ -197,6 +197,18 @@ function datosEdad(categoria) {
 
 /* 2. Filtros y elegibilidad */
 
+// Los enlaces compartidos antes de la versión 2.4 también siguen funcionando.
+function normalizarSexo(sexo) {
+    const valor = normalizar(sexo).trim();
+    if (["femenino", "femenina", "mujer"].includes(valor)) {
+        return "Femenino";
+    }
+    if (["masculino", "masculina", "varon"].includes(valor)) {
+        return "Masculino";
+    }
+    return "";
+}
+
 function evaluarCategoria(categoria, filtros, temporada) {
     if (filtros.estado === "abiertos" && categoria.estado !== "Abierto") return null;
     if (filtros.estado === "pendientes" &&
@@ -204,8 +216,9 @@ function evaluarCategoria(categoria, filtros, temporada) {
 
     let elegibilidadPendiente = false;
 
-    if (filtros.sexo) {
-        const rama = filtros.sexo === "Mujer" ? "Femenina" : "Masculina";
+    const sexo = normalizarSexo(filtros.sexo);
+    if (sexo) {
+        const rama = sexo === "Femenino" ? "Femenina" : "Masculina";
         if (categoria.rama === "Sin confirmar") {
             elegibilidadPendiente = true;
         } else if (categoria.rama !== rama && categoria.rama !== "Mixta") {
@@ -266,7 +279,7 @@ function buscarClubes(datos, filtros) {
             return { club, coincidencias, estado: estadoResultado(coincidencias) };
         })
         .filter(resultado => resultado.coincidencias.length
-            || (filtros.estado === "todos" && !filtros.sexo && !filtros.anio))
+            || (filtros.estado === "todos" && !normalizarSexo(filtros.sexo) && !filtros.anio))
         .sort((a, b) => a.estado.prioridad - b.estado.prioridad
             || a.club.nombre.localeCompare(b.club.nombre, "es"));
 }
@@ -312,10 +325,11 @@ function grupoCategorias(coincidencias) {
 }
 
 function contactosInstagram(club, sexo, tieneFemenino) {
-    if (sexo === "Mujer") {
+    sexo = normalizarSexo(sexo);
+    if (sexo === "Femenino") {
         return [{ url: club.instagram_femenino || club.instagram, nombre: "Instagram" }];
     }
-    if (sexo === "Varón") return [{ url: club.instagram, nombre: "Instagram" }];
+    if (sexo === "Masculino") return [{ url: club.instagram, nombre: "Instagram" }];
     const contactos = [{ url: club.instagram, nombre: "Instagram" }];
     if (tieneFemenino && club.instagram_femenino && club.instagram_femenino !== club.instagram) {
         contactos.push({ url: club.instagram_femenino, nombre: "Instagram Fem" });
@@ -325,14 +339,14 @@ function contactosInstagram(club, sexo, tieneFemenino) {
 
 function botonesContacto(resultado, ampliado = false) {
     const { club, coincidencias } = resultado;
-    const sexo = estadoApp.filtros.sexo;
+    const sexo = normalizarSexo(estadoApp.filtros.sexo);
     const tieneFemenino = coincidencias.some(r => r.categoria.rama === "Femenina");
 
     const categoriaTelefono = coincidencias.flatMap(r => [
         r.categoria.whatsapp1, r.categoria.whatsapp2
     ]).find(Boolean);
 
-    const telefono = sexo === "Mujer"
+    const telefono = sexo === "Femenino"
         ? club.whatsapp_femenino || categoriaTelefono || club.whatsapp
         : club.whatsapp || categoriaTelefono;
 
@@ -533,8 +547,17 @@ function cerrarMiniMapa() {
 function colorPunto(clase) {
     const permitidas = ["abierto", "consulta", "cerrado", "neutro", "ubicacion-usuario"];
     const estado = permitidas.includes(clase) ? clase : "neutro";
-    return getComputedStyle(document.documentElement)
+    // Respaldo explícito por si la hoja de estilos todavía no está disponible.
+    const respaldo = {
+        abierto: "#269653",
+        consulta: "#d49b28",
+        cerrado: "#cc3838",
+        neutro: "#737780",
+        "ubicacion-usuario": "#267dff"
+    };
+    const colorCSS = getComputedStyle(document.documentElement)
         .getPropertyValue("--punto-" + estado).trim();
+    return colorCSS || respaldo[estado];
 }
 
 async function iniciarMiniMapa(club, estado) {
@@ -651,7 +674,7 @@ async function renderizarMapa() {
 // Se guarda solamente la preferencia de vista, no los filtros ni la ubicación.
 function guardarVista(vista) {
     try {
-        localStorage.setItem("villa-guia-vista", vista);
+        localStorage.setItem("villa-guia-vista-v24", vista);
     } catch {
         // El navegador puede tener el almacenamiento deshabilitado.
     }
@@ -659,10 +682,20 @@ function guardarVista(vista) {
 
 function vistaGuardada() {
     try {
-        return localStorage.getItem("villa-guia-vista");
+        return localStorage.getItem("villa-guia-vista-v24");
     } catch {
         return null;
     }
+}
+
+function vistaInicial(vistaURL, preferencia) {
+    if (["mapa", "lista"].includes(vistaURL)) {
+        return vistaURL;
+    }
+    if (["mapa", "lista"].includes(preferencia)) {
+        return preferencia;
+    }
+    return "mapa";
 }
 
 function cambiarVista(vista, guardar = true) {
@@ -751,7 +784,7 @@ function actualizarURL() {
 }
 
 function cargarSelectores(datos) {
-    for (let anio = datos.temporada - 4; anio >= datos.temporada - 21; anio--) {
+    for (let anio = datos.temporada - 21; anio <= datos.temporada - 4; anio++) {
         ID("anio").add(new Option(anio, anio));
     }
     const departamentos = [...new Set(datos.clubes.map(c => c.departamento).filter(Boolean))]
@@ -761,7 +794,8 @@ function cargarSelectores(datos) {
     }
     const parametros = new URLSearchParams(location.search);
     for (const id of ["sexo", "anio", "buscar", "departamento", "estado"]) {
-        const valor = parametros.get(id);
+        const valorURL = parametros.get(id);
+        const valor = id === "sexo" ? normalizarSexo(valorURL) : valorURL;
         if (valor) {
             const elemento = ID(id);
             if (elemento.tagName !== "SELECT" || [...elemento.options].some(o => o.value === valor)) {
@@ -847,9 +881,11 @@ async function iniciar() {
             datos.clubes.filter(c => c.categorias.some(r => r.estado === "Abierto")).length;
         ID("fecha-datos").textContent = "Datos generados: " + datos.generado.split("-").reverse().join("/");
         cargarSelectores(datos);
-        const vista = new URLSearchParams(location.search).get("vista") || vistaGuardada();
+        // El mapa es la vista inicial. Una vista explícita de un enlace o
+        // una preferencia elegida en esta versión tiene prioridad.
+        const vista = vistaInicial(new URLSearchParams(location.search).get("vista"), vistaGuardada());
         aplicarFiltros();
-        cambiarVista(vista === "mapa" ? "mapa" : "lista", false);
+        cambiarVista(vista, false);
     } catch (error) {
         console.error(error);
         ID("resumen-resultados").textContent = "No se pudieron cargar los datos. Probá abrir la web desde un servidor local o GitHub Pages.";
@@ -860,5 +896,5 @@ if (typeof document !== "undefined") iniciar();
 
 // Exportaciones para pruebas de la lógica sin navegador.
 if (typeof module !== "undefined") module.exports = {
-    evaluarCategoria, buscarClubes, estadoResultado, estadoCategoria, colorPunto, contactosInstagram, datosEdad, rutaEscudo, codigoClub
+    evaluarCategoria, buscarClubes, estadoResultado, estadoCategoria, colorPunto, normalizarSexo, vistaInicial, contactosInstagram, datosEdad, rutaEscudo, codigoClub
 };
