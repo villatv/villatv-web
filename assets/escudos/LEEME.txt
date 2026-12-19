@@ -1,0 +1,3 @@
+Colocá aquí los escudos de los clubes en WebP o PNG, preferiblemente
+128 x 128 px, con fondo transparente y sin deformar el escudo.
+Indicá la ruta correspondiente en la pestaña Clubes del Google Sheet.
