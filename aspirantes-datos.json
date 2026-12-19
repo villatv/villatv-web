@@ -1,605 +1,3953 @@
-[
-  {
-    "id": "25-de-agosto-femenino",
-    "club": "25 de Agosto",
-    "rama": "Femenino",
-    "categorias": [
-      { "nombre": "U12", "anios": [2015, 2016, 2017, 2018, 2019] },
-      { "nombre": "U14", "anios": [2014, 2013] },
-      { "nombre": "U16", "anios": [2012, 2011] },
-      { "nombre": "U19", "anios": [2010, 2009, 2008] }
-    ],
-    "horarios": [],
-    "direccion": "José Bado 3186 (Villa Dolores)",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59898236736", "mostrar": "098 236 736" }
-    ],
-    "instagram": "https://www.instagram.com/p/DfAa6g9PghK/",
-    "formulario": "",
-    "nota": ""
-  },
-  {
-    "id": "atenas-femenino",
-    "club": "Atenas",
-    "rama": "Femenino",
-    "categorias": [
-      { "nombre": "U12", "anios": [2020, 2019, 2018, 2017, 2016, 2015] },
-      { "nombre": "U14", "anios": [2014, 2013] },
-      { "nombre": "U16", "anios": [2012, 2011] },
-      { "nombre": "U19", "anios": [2010, 2009, 2008] }
-    ],
-    "horarios": [],
-    "direccion": "Cebollati 1434 (Palermo)",
-    "contactos": [],
-    "instagram": "",
-    "formulario": "",
-    "nota": "Teléfono de contacto a confirmar."
-  },
-  {
-    "id": "cordon-femenino",
-    "club": "Cordón",
-    "rama": "Femenino",
-    "categorias": [
-      { "nombre": "U12", "anios": [2015, 2016, 2017, 2018, 2019] },
-      { "nombre": "U14", "anios": [2013, 2014] },
-      { "nombre": "U16", "anios": [2011, 2012] },
-      { "nombre": "U19", "anios": [2008, 2009, 2010] }
-    ],
-    "horarios": [],
-    "direccion": "Galicia 1673 (Cordón)",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59891923053", "mostrar": "091 923 053" }
-    ],
-    "instagram": "",
-    "formulario": "",
-    "nota": ""
-  },
-  {
-    "id": "cordon-masculino",
-    "club": "Cordón",
-    "rama": "Masculino",
-    "categorias": [
-      { "nombre": "U11", "anios": [2016, 2017, 2018] },
-      { "nombre": "U12", "anios": [2015] },
-      { "nombre": "U14", "anios": [2013, 2014] },
-      { "nombre": "U16", "anios": [2011, 2012] },
-      { "nombre": "U18", "anios": [2009, 2010] },
-      { "nombre": "U20", "anios": [2007, 2008] }
-    ],
-    "horarios": [],
-    "direccion": "Galicia 1673 (Cordón)",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59891923053", "mostrar": "091 923 053" }
-    ],
-    "instagram": "",
-    "formulario": "",
-    "nota": ""
-  },
-  {
-    "id": "defensor-sporting-femenino",
-    "club": "Defensor Sporting",
-    "rama": "Femenino",
-    "categorias": [
-      { "nombre": "U12", "anios": [2015] },
-      { "nombre": "U14", "anios": [2013, 2014] },
-      { "nombre": "U16", "anios": [2011, 2012] }
-    ],
-    "horarios": [],
-    "direccion": "Jaime Zudañez 2537 (Punta Carretas)",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59891302534", "mostrar": "091 302 534" }
-    ],
-    "instagram": "https://www.instagram.com/p/Dg83xKcqk0D/",
-    "formulario": "https://docs.google.com/forms/d/e/1FAIpQLScQw6a98ybTYaZCN75SlYHeHne6aEDe3kmTUOufTUVHFd2Prw/viewform?vc=0&c=0&w=1&flr=0",
-    "nota": ""
-  },
-  {
-    "id": "defensor-sporting-masculino",
-    "club": "Defensor Sporting",
-    "rama": "Masculino",
-    "categorias": [
-      { "nombre": "U12", "anios": [2015] },
-      { "nombre": "U14", "anios": [2013, 2014] },
-      { "nombre": "U16", "anios": [2011, 2012] },
-      { "nombre": "U18", "anios": [2009, 2010] }
-    ],
-    "horarios": [],
-    "direccion": "Jaime Zudañez 2537 (Punta Carretas)",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59891302534", "mostrar": "091 302 534" }
-    ],
-    "instagram": "https://www.instagram.com/p/Dg6QRFYKHjF/",
-    "formulario": "https://docs.google.com/forms/d/e/1FAIpQLScQw6a98ybTYaZCN75SlYHeHne6aEDe3kmTUOufTUVHFd2Prw/viewform?vc=0&c=0&w=1&flr=0",
-    "nota": "Inicio 11 de Enero."
-  },
-  {
-    "id": "defensores-de-maronas-femenino",
-    "club": "Defensores de Maroñas",
-    "rama": "Femenino",
-    "categorias": [
-      { "nombre": "U12", "anios": [2015, 2016, 2017, 2018, 2019] },
-      { "nombre": "U14", "anios": [2013, 2014] },
-      { "nombre": "U16", "anios": [2011, 2012] },
-      { "nombre": "U19", "anios": [2008, 2009, 2010] }
-    ],
-    "horarios": [],
-    "direccion": "Av. José Belloni 3283 (Maroñas)",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59896437007", "mostrar": "096 437 007" }
-    ],
-    "instagram": "",
-    "formulario": "",
-    "nota": ""
-  },
-  {
-    "id": "defensores-de-maronas-masculino",
-    "club": "Defensores de Maroñas",
-    "rama": "Masculino",
-    "categorias": [
-      { "nombre": "U11", "anios": [2016, 2017, 2018] },
-      { "nombre": "U12", "anios": [2015] },
-      { "nombre": "U14", "anios": [2013, 2014] },
-      { "nombre": "U16", "anios": [2011, 2012] },
-      { "nombre": "U18", "anios": [2009, 2010] },
-      { "nombre": "U20", "anios": [2007, 2008] }
-    ],
-    "horarios": [],
-    "direccion": "Av. José Belloni 3283 (Maroñas)",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59896437007", "mostrar": "096 437 007" }
-    ],
-    "instagram": "",
-    "formulario": "",
-    "nota": ""
-  },
-  {
-    "id": "goes-masculino",
-    "club": "Goes",
-    "rama": "Masculino",
-    "categorias": [
-      { "nombre": "U11", "anios": [2016, 2017, 2018] },
-      { "nombre": "U12", "anios": [2015] },
-      { "nombre": "U14", "anios": [2013, 2014] },
-      { "nombre": "U16", "anios": [2011, 2012] },
-      { "nombre": "U18", "anios": [2009, 2010] },
-      { "nombre": "U20", "anios": [2007, 2008] }
-    ],
-    "horarios": [],
-    "direccion": "Vilardebo 1931 (Goes)",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59898010434", "mostrar": "098 010 434" }
-    ],
-    "instagram": "https://www.instagram.com/p/DgqaW6xkwPA/",
-    "formulario": "",
-    "nota": ""
-  },
-  {
-    "id": "hebraica-macabi-masculino",
-    "club": "Hebraica Macabi",
-    "rama": "Masculino",
-    "categorias": [
-      { "nombre": "U11", "anios": [2016, 2017] },
-      { "nombre": "U12", "anios": [2015] },
-      { "nombre": "U14", "anios": [2013, 2014] },
-      { "nombre": "U16", "anios": [2011, 2012] },
-      { "nombre": "U18", "anios": [2009, 2010] },
-      { "nombre": "U20", "anios": [2007, 2008] }
-    ],
-    "horarios": [],
-    "direccion": "Camacuá 623 (Ciudad Vieja)",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59895939826", "mostrar": "095 939 826" }
-    ],
-    "instagram": "https://www.instagram.com/p/DgtEdV3B6S4/",
-    "formulario": "",
-    "nota": ""
-  },
-  {
-    "id": "juventud-femenino",
-    "club": "Juventud",
-    "rama": "Femenino",
-    "categorias": [],
-    "horarios": [],
-    "direccion": "",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59891448936", "mostrar": "091 448 936" }
-    ],
-    "instagram": "https://www.instagram.com/p/Dg8DJwyR8QU/",
-    "formulario": "",
-    "nota": "Categorías y dirección a confirmar en la publicación o por contacto."
-  },
-  {
-    "id": "juventud-masculino",
-    "club": "Juventud",
-    "rama": "Masculino",
-    "categorias": [],
-    "horarios": [],
-    "direccion": "",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59891448936", "mostrar": "091 448 936" }
-    ],
-    "instagram": "https://www.instagram.com/p/Dg8DJwyR8QU/",
-    "formulario": "",
-    "nota": "Categorías y dirección a confirmar en la publicación o por contacto."
-  },
-  {
-    "id": "marne-femenino",
-    "club": "Marne",
-    "rama": "Femenino",
-    "categorias": [
-      { "nombre": "U12", "anios": [2015, 2016, 2017, 2018, 2019] },
-      { "nombre": "U14", "anios": [2013, 2014] },
-      { "nombre": "U16", "anios": [2011, 2012] },
-      { "nombre": "U19", "anios": [2008, 2009, 2010] }
-    ],
-    "horarios": [],
-    "direccion": "Marne 3411 (Nuevo Centro Shopping / Mercado Modelo)",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59899059884", "mostrar": "099 059 884" }
-    ],
-    "instagram": "https://www.instagram.com/p/Dgr_BiQSEpj/",
-    "formulario": "",
-    "nota": ""
-  },
-  {
-    "id": "marne-masculino",
-    "club": "Marne",
-    "rama": "Masculino",
-    "categorias": [
-      { "nombre": "U12", "anios": [2015] },
-      { "nombre": "U14", "anios": [2013, 2014] },
-      { "nombre": "U16", "anios": [2011, 2012] },
-      { "nombre": "U18", "anios": [2009, 2010] },
-      { "nombre": "U20", "anios": [2007, 2008] }
-    ],
-    "horarios": [],
-    "direccion": "Marne 3411 (Nuevo Centro Shopping / Mercado Modelo)",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59899059884", "mostrar": "099 059 884" }
-    ],
-    "instagram": "https://www.instagram.com/p/Dgr_BiQSEpj/",
-    "formulario": "",
-    "nota": ""
-  },
-  {
-    "id": "miramar-masculino",
-    "club": "Miramar",
-    "rama": "Masculino",
-    "categorias": [
-      { "nombre": "U14", "anios": [2013, 2014] },
-      { "nombre": "U16", "anios": [2011, 2012] },
-      { "nombre": "U18", "anios": [2009, 2010] },
-      { "nombre": "U20", "anios": [2007, 2008] }
-    ],
-    "horarios": [],
-    "direccion": "Santiago Gadea 3537 (Buceo)",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59898474909", "mostrar": "098 474 909" }
-    ],
-    "instagram": "",
-    "formulario": "",
-    "nota": ""
-  },
-  {
-    "id": "miramar-mixto",
-    "club": "Miramar",
-    "rama": "Mixto",
-    "categorias": [
-      { "nombre": "Escuelita", "anios": [2019, 2020, 2021, 2022] },
-      { "nombre": "U11", "anios": [2016, 2017, 2018] },
-      { "nombre": "U12", "anios": [2015] }
-    ],
-    "horarios": [],
-    "direccion": "Santiago Gadea 3537 (Buceo)",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59898474909", "mostrar": "098 474 909" }
-    ],
-    "instagram": "",
-    "formulario": "",
-    "nota": ""
-  },
-  {
-    "id": "montevideo-bbc-masculino",
-    "club": "Montevideo BBC",
-    "rama": "Masculino",
-    "categorias": [
-      { "nombre": "U12", "anios": [2015] },
-      { "nombre": "U14", "anios": [2013, 2014] },
-      { "nombre": "U16", "anios": [2011, 2012] },
-      { "nombre": "U18", "anios": [2009, 2010] },
-      { "nombre": "U20", "anios": [2007, 2008] }
-    ],
-    "horarios": [],
-    "direccion": "Porongos 2203 (Mercado Agrícola)",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59894938067", "mostrar": "094 938 067" }
-    ],
-    "instagram": "https://www.instagram.com/p/Dfk-ckcFb9M/",
-    "formulario": "",
-    "nota": ""
-  },
-  {
-    "id": "nacional-masculino",
-    "club": "Nacional",
-    "rama": "Masculino",
-    "categorias": [
-      { "nombre": "U12", "anios": [2015, 2016, 2017] },
-      { "nombre": "U14", "anios": [2013, 2014] }
-    ],
-    "horarios": [],
-    "direccion": "Comandante Braga 2663 (La Blanqueada)",
-    "contactos": [],
-    "instagram": "https://www.instagram.com/p/DgWGHUxxTOt/",
-    "formulario": "https://docs.google.com/forms/d/e/1FAIpQLSdromkROVn4Qd88a0pbD4wOBcETcwX1CC3GsLamw0TOePhc2w/viewform",
-    "nota": ""
-  },
-  {
-    "id": "olivol-mundial-femenino",
-    "club": "Olivol Mundial",
-    "rama": "Femenino",
-    "categorias": [
-      { "nombre": "U12", "anios": [2015, 2016] },
-      { "nombre": "U14", "anios": [2013, 2014] },
-      { "nombre": "U16", "anios": [2011, 2012] },
-      { "nombre": "U19", "anios": [2008, 2009, 2010] }
-    ],
-    "horarios": [],
-    "direccion": "Av. Millan 2843 (Reducto)",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59895782316", "mostrar": "095 782 316" }
-    ],
-    "instagram": "https://www.instagram.com/p/DgnZUt3J7H9/",
-    "formulario": "",
-    "nota": ""
-  },
-  {
-    "id": "reducto-masculino",
-    "club": "Reducto",
-    "rama": "Masculino",
-    "categorias": [
-      { "nombre": "U12", "anios": [2015] },
-      { "nombre": "U14", "anios": [2013, 2014] },
-      { "nombre": "U16", "anios": [2011, 2012] },
-      { "nombre": "U18", "anios": [2009, 2010] },
-      { "nombre": "U20", "anios": [2007, 2008] }
-    ],
-    "horarios": [],
-    "direccion": "",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59899597675", "mostrar": "099 597 675" }
-    ],
-    "instagram": "",
-    "formulario": "",
-    "nota": "Dirección a confirmar."
-  },
-  {
-    "id": "san-telmo-rapido-sport-masculino",
-    "club": "San Telmo Rápido Sport",
-    "rama": "Masculino",
-    "categorias": [
-      { "nombre": "U12", "anios": [2015] },
-      { "nombre": "U14", "anios": [2013, 2014] },
-      { "nombre": "U16", "anios": [2011, 2012] },
-      { "nombre": "U18", "anios": [2009, 2010] },
-      { "nombre": "U20", "anios": [2007, 2008] }
-    ],
-    "horarios": [],
-    "direccion": "Cardal 3313",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59898600148", "mostrar": "098 600 148" }
-    ],
-    "instagram": "https://www.instagram.com/p/DfkRUFGNtuZ/",
-    "formulario": "",
-    "nota": ""
-  },
-  {
-    "id": "san-telmo-rapido-sport-mixto",
-    "club": "San Telmo Rápido Sport",
-    "rama": "Mixto",
-    "categorias": [
-      { "nombre": "De 6 a 11 años", "anios": [2016, 2017, 2018, 2019, 2020, 2021] }
-    ],
-    "horarios": [],
-    "direccion": "Cardal 3313",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59898600148", "mostrar": "098 600 148" }
-    ],
-    "instagram": "https://www.instagram.com/p/DeM6vyqt_vd/",
-    "formulario": "",
-    "nota": ""
-  },
-  {
-    "id": "tabare-femenino",
-    "club": "Tabaré",
-    "rama": "Femenino",
-    "categorias": [
-      { "nombre": "U12", "anios": [2015, 2016] },
-      { "nombre": "U14", "anios": [2013, 2014] },
-      { "nombre": "U16", "anios": [2011, 2012] },
-      { "nombre": "U19", "anios": [2008, 2009, 2010] }
-    ],
-    "horarios": [],
-    "direccion": "Brito del Pino 1534 (Parque Batlle)",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59891342354", "mostrar": "091 342 354" }
-    ],
-    "instagram": "https://www.instagram.com/p/Dg0VJ9pxmm3/",
-    "formulario": "",
-    "nota": ""
-  },
-  {
-    "id": "tabare-masculino",
-    "club": "Tabaré",
-    "rama": "Masculino",
-    "categorias": [
-      { "nombre": "U11", "anios": [2016, 2017, 2018] },
-      { "nombre": "U12", "anios": [2015] },
-      { "nombre": "U14", "anios": [2013, 2014] },
-      { "nombre": "U16", "anios": [2011, 2012] },
-      { "nombre": "U18", "anios": [2009, 2010] },
-      { "nombre": "U20", "anios": [2007, 2008] }
-    ],
-    "horarios": [],
-    "direccion": "Brito del Pino 1534 (Parque Batlle)",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59891342354", "mostrar": "091 342 354" }
-    ],
-    "instagram": "https://www.instagram.com/p/Dg0VJ9pxmm3/",
-    "formulario": "",
-    "nota": "En el TXT figura un bloque Mixto con '?????' pendiente de confirmar."
-  },
-  {
-    "id": "trouville-femenino",
-    "club": "Trouville",
-    "rama": "Femenino",
-    "categorias": [
-      { "nombre": "U12", "anios": [2015, 2016] },
-      { "nombre": "U14", "anios": [2013, 2014] }
-    ],
-    "horarios": [],
-    "direccion": "Chucarro 1031",
-    "contactos": [],
-    "instagram": "https://www.instagram.com/p/Dgvr_UJsiIM/",
-    "formulario": "",
-    "nota": ""
-  },
-  {
-    "id": "verdirrojo-femenino",
-    "club": "Verdirrojo",
-    "rama": "Femenino",
-    "categorias": [
-      { "nombre": "U12", "anios": [2015, 2016] },
-      { "nombre": "U14", "anios": [2014, 2013] },
-      { "nombre": "U16", "anios": [2012, 2011] }
-    ],
-    "horarios": [],
-    "direccion": "Prusia 1617 (Cerro)",
-    "contactos": [],
-    "instagram": "",
-    "formulario": "",
-    "nota": "Teléfono de contacto a confirmar."
-  },
-  {
-    "id": "verdirrojo-masculino",
-    "club": "Verdirrojo",
-    "rama": "Masculino",
-    "categorias": [
-      { "nombre": "U14", "anios": [2013, 2014] },
-      { "nombre": "U16", "anios": [2011, 2012] },
-      { "nombre": "U18", "anios": [2009, 2010] },
-      { "nombre": "U20", "anios": [2007, 2008] }
-    ],
-    "horarios": [],
-    "direccion": "Prusia 1617 (Cerro)",
-    "contactos": [],
-    "instagram": "",
-    "formulario": "",
-    "nota": "Teléfono de contacto a confirmar."
-  },
-  {
-    "id": "welcome-femenino",
-    "club": "Welcome",
-    "rama": "Femenino",
-    "categorias": [
-      { "nombre": "U16", "anios": [2011, 2012, 2013] }
-    ],
-    "horarios": [],
-    "direccion": "Emilio Frugoni 934 (Palermo)",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59895746001", "mostrar": "095 746 001" }
-    ],
-    "instagram": "https://www.instagram.com/p/DgGf-XNDL9Q/",
-    "formulario": "",
-    "nota": ""
-  },
-  {
-    "id": "welcome-masculino",
-    "club": "Welcome",
-    "rama": "Masculino",
-    "categorias": [
-      { "nombre": "U16", "anios": [2011, 2012] },
-      { "nombre": "U18", "anios": [2009, 2010] },
-      { "nombre": "U20", "anios": [2007, 2008] }
-    ],
-    "horarios": [],
-    "direccion": "Emilio Frugoni 934 (Palermo)",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59892934924", "mostrar": "092 934 924" }
-    ],
-    "instagram": "",
-    "formulario": "",
-    "nota": ""
-  },
-  {
-    "id": "welcome-mixto",
-    "club": "Welcome",
-    "rama": "Mixto",
-    "categorias": [
-      { "nombre": "U11", "anios": [2016, 2017, 2018] },
-      { "nombre": "U12", "anios": [2015] },
-      { "nombre": "U14", "anios": [2013, 2014] }
-    ],
-    "horarios": [],
-    "direccion": "Emilio Frugoni 934 (Palermo)",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59892934924", "mostrar": "092 934 924" }
-    ],
-    "instagram": "https://www.instagram.com/p/Db6VPz4hzYo/",
-    "formulario": "",
-    "nota": ""
-  },
-  {
-    "id": "yale-femenino",
-    "club": "Yale",
-    "rama": "Femenino",
-    "categorias": [
-      { "nombre": "U14", "anios": [2013, 2014] },
-      { "nombre": "U16", "anios": [2011, 2012] },
-      { "nombre": "U19", "anios": [2008, 2009, 2010] }
-    ],
-    "horarios": [],
-    "direccion": "Gustavo Gallinal 1989 (Jacinto Vera)",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59898586919", "mostrar": "098 586 919" }
-    ],
-    "instagram": "https://www.instagram.com/p/DeNumyfuU9B/",
-    "formulario": "",
-    "nota": ""
-  },
-  {
-    "id": "yale-masculino",
-    "club": "Yale",
-    "rama": "Masculino",
-    "categorias": [
-      { "nombre": "U14", "anios": [2013, 2014] },
-      { "nombre": "U16", "anios": [2011, 2012] },
-      { "nombre": "U18", "anios": [2009, 2010] },
-      { "nombre": "U20", "anios": [2007, 2008] }
-    ],
-    "horarios": [],
-    "direccion": "Gustavo Gallinal 1989 (Jacinto Vera)",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59898586919", "mostrar": "098 586 919" }
-    ],
-    "instagram": "https://www.instagram.com/p/DeNumyfuU9B/",
-    "formulario": "",
-    "nota": ""
-  },
-  {
-    "id": "yale-mixto",
-    "club": "Yale",
-    "rama": "Mixto",
-    "categorias": [
-      { "nombre": "U11", "anios": [2016, 2017, 2018] },
-      { "nombre": "U12", "anios": [2015] }
-    ],
-    "horarios": [],
-    "direccion": "Gustavo Gallinal 1989 (Jacinto Vera)",
-    "contactos": [
-      { "etiqueta": "Contacto", "telefono": "59898586919", "mostrar": "098 586 919" }
-    ],
-    "instagram": "https://www.instagram.com/p/DeNumyfuU9B/",
-    "formulario": "",
-    "nota": ""
-  }
-]
+{
+  "temporada": 2027,
+  "generado": "2026-12-19",
+  "clubes": [
+    {
+      "id": "25-de-agosto",
+      "nombre": "25 de Agosto",
+      "categorias": [
+        {
+          "categoria": "Escuelita",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": null,
+          "hasta": null,
+          "edades_verificadas": true,
+          "edad_min": 5,
+          "edad_max": null
+        },
+        {
+          "categoria": "U11 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U19 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2008,
+          "hasta": 2010,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Villa Dolores",
+      "departamento": "Montevideo",
+      "direccion": "Dr José Luis Bado 3186",
+      "instagram": "https://www.instagram.com/c.a.25.de.agosto",
+      "instagram_femenino": "https://www.instagram.com/25deagosto.basketfemenino/",
+      "whatsapp_femenino": "59898236736",
+      "lat": -34.901385,
+      "lon": -56.146828
+    },
+    {
+      "id": "aguada",
+      "nombre": "Aguada",
+      "categorias": [
+        {
+          "categoria": "Escuelita",
+          "estado": "Sin información",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": null,
+          "hasta": null,
+          "edades_verificadas": true,
+          "edad_min": null,
+          "edad_max": null
+        },
+        {
+          "categoria": "U11 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U19 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2008,
+          "hasta": 2010,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Aguada",
+      "departamento": "Montevideo",
+      "direccion": "Av. San Martin 2261",
+      "instagram": "https://www.instagram.com/aguadaformativas/",
+      "instagram_femenino": "https://www.instagram.com/aguadafemenino/",
+      "lat": -34.884812,
+      "lon": -56.187214
+    },
+    {
+      "id": "albatros",
+      "nombre": "Albatros",
+      "categorias": [
+        {
+          "categoria": "U11 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Atahualpa",
+      "departamento": "Montevideo",
+      "direccion": "Av. Luis Alberto de Herrera 4235",
+      "instagram": "https://www.instagram.com/clubdalbatros/",
+      "lat": -34.859621,
+      "lon": -56.189237
+    },
+    {
+      "id": "atenas",
+      "nombre": "Atenas",
+      "categorias": [
+        {
+          "categoria": "Escuelita",
+          "estado": "Sin información",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": null,
+          "hasta": null,
+          "edades_verificadas": true,
+          "edad_min": null,
+          "edad_max": null
+        },
+        {
+          "categoria": "U11 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "General",
+          "rama": "Femenina",
+          "estado": "Abierto",
+          "desde": 2008,
+          "hasta": 2020,
+          "edades_verificadas": true,
+          "nota": "Convoca a chicas; anuncia U12 a U19 en 2027. Categoría concreta a consultar."
+        }
+      ],
+      "barrio": "Palermo",
+      "departamento": "Montevideo",
+      "direccion": "Cebollatí 1434",
+      "instagram": "https://www.instagram.com/formativas_atenas/",
+      "lat": -34.913688,
+      "lon": -56.184363
+    },
+    {
+      "id": "auriblanco",
+      "nombre": "Auriblanco",
+      "categorias": [
+        {
+          "categoria": "U11 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Bella Vista",
+      "departamento": "Montevideo",
+      "direccion": "San Juan 2775",
+      "instagram": "https://www.instagram.com/auriblancobc/",
+      "lat": -34.87895,
+      "lon": -56.198591
+    },
+    {
+      "id": "bigua",
+      "nombre": "Biguá",
+      "categorias": [
+        {
+          "categoria": "U11 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U19 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2008,
+          "hasta": 2010,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Villa Biarritz",
+      "departamento": "Montevideo",
+      "direccion": "Vazquez Ledesma 2968",
+      "instagram": "https://www.instagram.com/biguaformativas",
+      "lat": -34.920837,
+      "lon": -56.153179
+    },
+    {
+      "id": "bohemios",
+      "nombre": "Bohemios",
+      "categorias": [
+        {
+          "categoria": "Escuelita",
+          "estado": "Por confirmar",
+          "registro_2026": false,
+          "rama": "Mixta",
+          "desde": null,
+          "hasta": null,
+          "edades_verificadas": true,
+          "edad_min": 9,
+          "edad_max": null
+        },
+        {
+          "categoria": "U11 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U19 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2008,
+          "hasta": 2010,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Pocitos",
+      "departamento": "Montevideo",
+      "direccion": "Gabriel Pereira 3025",
+      "instagram": "https://www.instagram.com/bohemios.uy/",
+      "instagram_femenino": "https://www.instagram.com/bohemiosfemenino/",
+      "lat": -34.906666,
+      "lon": -56.15031
+    },
+    {
+      "id": "capitol",
+      "nombre": "Capitol",
+      "categorias": [
+        {
+          "categoria": "U11 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Prado",
+      "departamento": "Montevideo",
+      "direccion": "Arquímedes 1170",
+      "instagram": "https://www.instagram.com/cscapitol/",
+      "lat": -34.869978,
+      "lon": -56.197595
+    },
+    {
+      "id": "capurro",
+      "nombre": "Capurro",
+      "categorias": [
+        {
+          "categoria": "U11 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Capurro",
+      "departamento": "Montevideo",
+      "direccion": "Capurro 922",
+      "instagram": "https://www.instagram.com/capurroformativas/",
+      "lat": -34.869637,
+      "lon": -56.20845
+    },
+    {
+      "id": "colon",
+      "nombre": "Colón",
+      "categorias": [
+        {
+          "categoria": "U11 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Brazo Oriental",
+      "departamento": "Montevideo",
+      "direccion": "Av San Martin 3159",
+      "instagram": "https://www.instagram.com/colonfutbolclub_uy/",
+      "lat": -34.868344,
+      "lon": -56.181442
+    },
+    {
+      "id": "cordon",
+      "nombre": "Cordón",
+      "categorias": [
+        {
+          "categoria": "Escuelita",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": null,
+          "hasta": null,
+          "edades_verificadas": true,
+          "edad_min": 5,
+          "edad_max": null
+        },
+        {
+          "categoria": "U11 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U19 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2008,
+          "hasta": 2010,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Cordón",
+      "departamento": "Montevideo",
+      "direccion": "Galicia 1673",
+      "instagram": "https://www.instagram.com/cordonformativas/",
+      "instagram_femenino": "https://www.instagram.com/femeninoclubcordon/",
+      "whatsapp": "59891923053",
+      "lat": -34.897798,
+      "lon": -56.181112
+    },
+    {
+      "id": "defensor-sporting",
+      "nombre": "Defensor Sporting",
+      "categorias": [
+        {
+          "categoria": "Escuelita",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": null,
+          "hasta": null,
+          "edades_verificadas": true,
+          "edad_min": 5,
+          "edad_max": null
+        },
+        {
+          "categoria": "U11 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U19 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2008,
+          "hasta": 2010,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Punta Carretas",
+      "departamento": "Montevideo",
+      "direccion": "Jaime Zudañez 2537",
+      "instagram": "https://www.instagram.com/dscformativas/",
+      "instagram_femenino": "https://www.instagram.com/dsc.basquetfeme/",
+      "web": "https://docs.google.com/forms/d/e/1FAIpQLScQw6a98ybTYaZCN75SlYHeHne6aEDe3kmTUOufTUVHFd2Prw/viewform?vc=0&c=0&w=1&flr=0",
+      "lat": -34.916215,
+      "lon": -56.1578
+    },
+    {
+      "id": "defensores-de-maronas",
+      "nombre": "Defensores de Maroñas",
+      "categorias": [
+        {
+          "categoria": "U11 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U19 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2008,
+          "hasta": 2010,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Maroñas",
+      "departamento": "Montevideo",
+      "direccion": "José Belloni 3283",
+      "instagram": "https://www.instagram.com/defensores_de_maronas_oficial/",
+      "lat": -34.846905,
+      "lon": -56.134845
+    },
+    {
+      "id": "goes",
+      "nombre": "Goes",
+      "categorias": [
+        {
+          "categoria": "Escuelita",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": null,
+          "hasta": null,
+          "edades_verificadas": true,
+          "edad_min": 5,
+          "edad_max": null
+        },
+        {
+          "categoria": "U11 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Goes",
+      "departamento": "Montevideo",
+      "direccion": "Vilardebo 1931",
+      "instagram": "https://www.instagram.com/goesformativas/",
+      "lat": -34.879105,
+      "lon": -56.177621
+    },
+    {
+      "id": "hebraica-y-macabi",
+      "nombre": "Hebraica y Macabi",
+      "categorias": [
+        {
+          "categoria": "U11 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Ciudad Vieja",
+      "departamento": "Montevideo",
+      "direccion": "Camacuá 623",
+      "instagram": "https://www.instagram.com/formativashebraicamacabi/",
+      "lat": -34.909508,
+      "lon": -56.200978
+    },
+    {
+      "id": "juventud",
+      "nombre": "Juventud",
+      "categorias": [
+        {
+          "categoria": "U11 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U19 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2008,
+          "hasta": 2010,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Las Piedras",
+      "departamento": "Canelones",
+      "direccion": "Lavalleja y Wilson Ferreira Aldunate",
+      "instagram": "https://www.instagram.com/juventud.basket/",
+      "lat": -34.724391,
+      "lon": -56.21714
+    },
+    {
+      "id": "lagomar",
+      "nombre": "Lagomar",
+      "categorias": [
+        {
+          "categoria": "Escuelita",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": null,
+          "hasta": null,
+          "edades_verificadas": true,
+          "edad_min": 6,
+          "edad_max": null
+        },
+        {
+          "categoria": "U11 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U19 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2008,
+          "hasta": 2010,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Lagomar",
+      "departamento": "Canelones",
+      "direccion": "Av del Country S9",
+      "instagram": "https://www.instagram.com/clublagomar/",
+      "whatsapp": "59897550771",
+      "lat": -34.838897,
+      "lon": -55.981699
+    },
+    {
+      "id": "larranaga",
+      "nombre": "Larrañaga",
+      "categorias": [
+        {
+          "categoria": "Escuelita",
+          "estado": "Sin información",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": null,
+          "hasta": null,
+          "edades_verificadas": true,
+          "edad_min": null,
+          "edad_max": null
+        },
+        {
+          "categoria": "U11 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U19 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2008,
+          "hasta": 2010,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "La Blanqueada",
+      "departamento": "Montevideo",
+      "direccion": "Francisco Simon 2318",
+      "instagram": "https://www.instagram.com/larranagacs/",
+      "lat": -34.884973,
+      "lon": -56.148484
+    },
+    {
+      "id": "larre-borges",
+      "nombre": "Larre Borges",
+      "categorias": [
+        {
+          "categoria": "Escuelita",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": null,
+          "hasta": null,
+          "edades_verificadas": true,
+          "edad_min": 6,
+          "edad_max": null
+        },
+        {
+          "categoria": "U11 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U19 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2008,
+          "hasta": 2010,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Unión",
+      "departamento": "Montevideo",
+      "direccion": "Jose Villagran 2554",
+      "instagram": "https://www.instagram.com/larreoficial/",
+      "whatsapp": "59898358925",
+      "lat": -34.869738,
+      "lon": -56.13306
+    },
+    {
+      "id": "layva",
+      "nombre": "Layva",
+      "categorias": [
+        {
+          "categoria": "U11 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Villa Dolores",
+      "departamento": "Montevideo",
+      "direccion": "Julio César 1466",
+      "instagram": "https://www.instagram.com/club_layva_oficial/",
+      "whatsapp": "59898192101",
+      "lat": -34.90023,
+      "lon": -56.141547
+    },
+    {
+      "id": "malvin",
+      "nombre": "Malvín",
+      "categorias": [
+        {
+          "categoria": "Escuelita",
+          "estado": "Sin información",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": null,
+          "hasta": null,
+          "edades_verificadas": true,
+          "edad_min": null,
+          "edad_max": null
+        },
+        {
+          "categoria": "U11 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U19 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2008,
+          "hasta": 2010,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Malvín",
+      "departamento": "Montevideo",
+      "direccion": "Av. Enrique Legrand 5163",
+      "instagram": "https://www.instagram.com/clubmalvin_basket/",
+      "lat": -34.89072,
+      "lon": -56.096728
+    },
+    {
+      "id": "marne",
+      "nombre": "Marne",
+      "categorias": [
+        {
+          "categoria": "Escuelita",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": null,
+          "hasta": null,
+          "edades_verificadas": true,
+          "edad_min": 6,
+          "edad_max": null
+        },
+        {
+          "categoria": "U11 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U19 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2008,
+          "hasta": 2010,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Nuevo Centro",
+      "departamento": "Montevideo",
+      "direccion": "Marne 3411",
+      "instagram": "https://www.instagram.com/marneoficial/",
+      "whatsapp": "59899059884",
+      "lat": -34.867005,
+      "lon": -56.167714
+    },
+    {
+      "id": "miramar",
+      "nombre": "Miramar",
+      "categorias": [
+        {
+          "categoria": "Escuelita",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Sin confirmar",
+          "desde": null,
+          "hasta": null,
+          "edades_verificadas": true,
+          "edad_min": 5,
+          "edad_max": null,
+          "nota": "Escuelita gratuita."
+        },
+        {
+          "categoria": "U11 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Buceo",
+      "departamento": "Montevideo",
+      "direccion": "Santiago Gadea 3537",
+      "instagram": "https://www.instagram.com/miramarbbc",
+      "whatsapp": "59898474909",
+      "lat": -34.891098,
+      "lon": -56.142618
+    },
+    {
+      "id": "montevideo",
+      "nombre": "Montevideo",
+      "categorias": [
+        {
+          "categoria": "Escuelita",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": null,
+          "hasta": null,
+          "edades_verificadas": true,
+          "edad_min": 6,
+          "edad_max": null
+        },
+        {
+          "categoria": "U11 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "La Comercial",
+      "departamento": "Montevideo",
+      "direccion": "Porongos 2203",
+      "instagram": "https://www.instagram.com/montevideobbc/",
+      "whatsapp": "59894938067",
+      "lat": -34.887873,
+      "lon": -56.182156
+    },
+    {
+      "id": "nacional",
+      "nombre": "Nacional",
+      "categorias": [
+        {
+          "categoria": "Escuelita",
+          "estado": "Sin información",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": null,
+          "hasta": null,
+          "edades_verificadas": true,
+          "edad_min": null,
+          "edad_max": null
+        },
+        {
+          "categoria": "U11 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "General",
+          "rama": "Sin confirmar",
+          "estado": "Abierto",
+          "desde": 2013,
+          "hasta": 2017,
+          "edades_verificadas": true,
+          "nota": "Generaciones convocadas; rama y categoría a consultar."
+        }
+      ],
+      "barrio": "La Blanqueada",
+      "departamento": "Montevideo",
+      "direccion": "Comandante Braga 2663",
+      "instagram": "https://www.instagram.com/formativasnacionalbasket/",
+      "web": "https://docs.google.com/forms/d/e/1FAIpQLSdromkROVn4Qd88a0pbD4wOBcETcwX1CC3GsLamw0TOePhc2w/viewform",
+      "lat": -34.886098,
+      "lon": -56.159713
+    },
+    {
+      "id": "nautico",
+      "nombre": "Náutico",
+      "categorias": [
+        {
+          "categoria": "Escuelita",
+          "estado": "Sin información",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": null,
+          "hasta": null,
+          "edades_verificadas": true,
+          "edad_min": null,
+          "edad_max": null
+        },
+        {
+          "categoria": "U11 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U19 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2008,
+          "hasta": 2010,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Punta Gorda",
+      "departamento": "Montevideo",
+      "direccion": "Rambla República de México 5840",
+      "instagram": "https://www.instagram.com/nauticobasket/",
+      "lat": -34.899011,
+      "lon": -56.071283
+    },
+    {
+      "id": "olimpia",
+      "nombre": "Olimpia",
+      "categorias": [
+        {
+          "categoria": "Escuelita",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": null,
+          "hasta": null,
+          "edades_verificadas": true,
+          "edad_min": 6,
+          "edad_max": null
+        },
+        {
+          "categoria": "U11 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Colón",
+      "departamento": "Montevideo",
+      "direccion": "Av Garzon 1923",
+      "instagram": "https://www.instagram.com/olimpia.formativasbasket/",
+      "whatsapp": "59899968539",
+      "lat": -34.805858,
+      "lon": -56.222441
+    },
+    {
+      "id": "olivol-mundial",
+      "nombre": "Olivol Mundial",
+      "categorias": [
+        {
+          "categoria": "Escuelita",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": null,
+          "hasta": null,
+          "edades_verificadas": true,
+          "edad_min": 6,
+          "edad_max": null
+        },
+        {
+          "categoria": "U11 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 F",
+          "estado": "Abierto",
+          "registro_2026": false,
+          "rama": "Femenina",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Abierto",
+          "registro_2026": false,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 F",
+          "estado": "Abierto",
+          "registro_2026": false,
+          "rama": "Femenina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U19 F",
+          "estado": "Abierto",
+          "registro_2026": false,
+          "rama": "Femenina",
+          "desde": 2008,
+          "hasta": 2010,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Reducto",
+      "departamento": "Montevideo",
+      "direccion": "Av. Millan 2843",
+      "instagram": "https://www.instagram.com/olivolmundialformativas/",
+      "whatsapp": "59899638305",
+      "lat": -34.874426,
+      "lon": -56.188648
+    },
+    {
+      "id": "penarol",
+      "nombre": "Peñarol",
+      "categorias": [
+        {
+          "categoria": "Escuelita",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": null,
+          "hasta": null,
+          "edades_verificadas": true,
+          "edad_min": 9,
+          "edad_max": null
+        },
+        {
+          "categoria": "U11 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U19 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2008,
+          "hasta": 2010,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Cordón",
+      "departamento": "Montevideo",
+      "direccion": "Magallanes 1721",
+      "instagram": "https://www.instagram.com/formativasbasketcap/",
+      "lat": -34.898615,
+      "lon": -56.182867
+    },
+    {
+      "id": "plaza-helvetico",
+      "nombre": "Plaza Helvético",
+      "categorias": [
+        {
+          "categoria": "U11 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U19 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2008,
+          "hasta": 2010,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Nueva Helvecia",
+      "departamento": "Colonia",
+      "direccion": "Guillermo Tell 1070",
+      "instagram": "https://www.instagram.com/club_plaza_nh/",
+      "lat": -34.288292,
+      "lon": -57.233518
+    },
+    {
+      "id": "reducto",
+      "nombre": "Reducto",
+      "categorias": [
+        {
+          "categoria": "Escuelita",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": null,
+          "hasta": null,
+          "edades_verificadas": true,
+          "edad_min": 5,
+          "edad_max": null
+        },
+        {
+          "categoria": "U11 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 F",
+          "estado": "Abierto",
+          "registro_2026": false,
+          "rama": "Femenina",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 F",
+          "estado": "Abierto",
+          "registro_2026": false,
+          "rama": "Femenina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U19 F",
+          "estado": "Abierto",
+          "registro_2026": false,
+          "rama": "Femenina",
+          "desde": 2008,
+          "hasta": 2010,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Reducto",
+      "departamento": "Montevideo",
+      "direccion": "San Fructuoso 1350",
+      "instagram": "https://www.instagram.com/club_reducto_formativas/",
+      "lat": -34.87839,
+      "lon": -56.189712
+    },
+    {
+      "id": "san-telmo-rapido-sport",
+      "nombre": "San Telmo Rápido Sport",
+      "categorias": [
+        {
+          "categoria": "Escuelita",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": null,
+          "hasta": null,
+          "edades_verificadas": true,
+          "edad_min": 6,
+          "edad_max": null
+        },
+        {
+          "categoria": "U11 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "La Blanqueada",
+      "departamento": "Montevideo",
+      "direccion": "Cardal 3313",
+      "instagram": "https://www.instagram.com/santelmors/",
+      "whatsapp": "59898600148",
+      "lat": -34.883649,
+      "lon": -56.143882
+    },
+    {
+      "id": "sayago",
+      "nombre": "Sayago",
+      "categorias": [
+        {
+          "categoria": "U11 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U19 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2008,
+          "hasta": 2010,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Sayago",
+      "departamento": "Montevideo",
+      "direccion": "Camino Ariel 4961",
+      "instagram": "https://www.instagram.com/sayago_basquetbol/",
+      "lat": -34.832638,
+      "lon": -56.218438
+    },
+    {
+      "id": "stockolmo",
+      "nombre": "Stockolmo",
+      "categorias": [
+        {
+          "categoria": "U11 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Prado",
+      "departamento": "Montevideo",
+      "direccion": "Camino Castro 404",
+      "instagram": "https://www.instagram.com/stockolmo_formativas/",
+      "lat": -34.854014,
+      "lon": -56.208985
+    },
+    {
+      "id": "tabare",
+      "nombre": "Tabaré",
+      "categorias": [
+        {
+          "categoria": "Escuelita",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": null,
+          "hasta": null,
+          "edades_verificadas": true,
+          "edad_min": 5,
+          "edad_max": null
+        },
+        {
+          "categoria": "U11 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U19 F",
+          "estado": "Abierto",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2008,
+          "hasta": 2010,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Parque Batlle",
+      "departamento": "Montevideo",
+      "direccion": "Brito del Pino 1534",
+      "instagram": "https://www.instagram.com/tabarebasquetbol/",
+      "whatsapp": "59891342354",
+      "lat": -34.899878,
+      "lon": -56.156866
+    },
+    {
+      "id": "trouville",
+      "nombre": "Trouville",
+      "categorias": [
+        {
+          "categoria": "U11 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Pocitos",
+      "departamento": "Montevideo",
+      "direccion": "Alejandro Chucarro 1031",
+      "instagram": "https://www.instagram.com/formativastrouville/",
+      "lat": -34.912628,
+      "lon": -56.149426
+    },
+    {
+      "id": "union-atletica",
+      "nombre": "Unión Atlética",
+      "categorias": [
+        {
+          "categoria": "U11 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Nuevo Malvín",
+      "departamento": "Montevideo",
+      "direccion": "Velsen 4509",
+      "instagram": "https://www.instagram.com/club_ua/",
+      "lat": -34.894742,
+      "lon": -56.113236
+    },
+    {
+      "id": "urunday-universitario",
+      "nombre": "Urunday Universitario",
+      "categorias": [
+        {
+          "categoria": "U11 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U19 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2008,
+          "hasta": 2010,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Prado",
+      "departamento": "Montevideo",
+      "direccion": "Av. Joaquin Suarez 3087",
+      "instagram": "https://www.instagram.com/formativasurunday/",
+      "lat": -34.873205,
+      "lon": -56.196755
+    },
+    {
+      "id": "urupan",
+      "nombre": "Urupan",
+      "categorias": [
+        {
+          "categoria": "U11 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Pando",
+      "departamento": "Canelones",
+      "direccion": "José Pedro Varela esq Ituzaingo",
+      "instagram": "https://www.instagram.com/formativasurupan/",
+      "lat": -34.721038,
+      "lon": -55.958976
+    },
+    {
+      "id": "verdirrojo",
+      "nombre": "Verdirrojo",
+      "categorias": [
+        {
+          "categoria": "U11 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Cerro",
+      "departamento": "Montevideo",
+      "direccion": "Prusia 1617",
+      "instagram": "https://www.instagram.com/verdirrojo.formativas/",
+      "lat": -34.886445,
+      "lon": -56.247202
+    },
+    {
+      "id": "welcome",
+      "nombre": "Welcome",
+      "categorias": [
+        {
+          "categoria": "U11 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 F",
+          "estado": "Abierto",
+          "registro_2026": false,
+          "rama": "Femenina",
+          "desde": 2011,
+          "hasta": 2013,
+          "edades_verificadas": true,
+          "horarios": "Lunes 16:00; Jueves 18:00; Viernes 17:00",
+          "nota": "Ya se puede comenzar a entrenar.",
+          "whatsapp1": "59895746001",
+          "whatsapp2": "59892934924"
+        }
+      ],
+      "barrio": "Palermo",
+      "departamento": "Montevideo",
+      "direccion": "Emilio Frugoni 924",
+      "instagram": "https://www.instagram.com/welcomeformativas/",
+      "lat": -34.91251,
+      "lon": -56.174669
+    },
+    {
+      "id": "yale",
+      "nombre": "Yale",
+      "categorias": [
+        {
+          "categoria": "U11 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2016,
+          "hasta": 2017,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 MIX",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Mixta",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U18 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2009,
+          "hasta": 2010,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U20 M",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Masculina",
+          "desde": 2007,
+          "hasta": 2008,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U12 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2015,
+          "hasta": 2016,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U14 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2013,
+          "hasta": 2014,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U16 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2011,
+          "hasta": 2012,
+          "edades_verificadas": true
+        },
+        {
+          "categoria": "U19 F",
+          "estado": "Por confirmar",
+          "registro_2026": true,
+          "rama": "Femenina",
+          "desde": 2008,
+          "hasta": 2010,
+          "edades_verificadas": true
+        }
+      ],
+      "barrio": "Jacinto Vera",
+      "departamento": "Montevideo",
+      "direccion": "Gustavo Gallinal 1989",
+      "instagram": "https://www.instagram.com/clubatleticoyale/",
+      "lat": -34.873223,
+      "lon": -56.174319
+    }
+  ]
+}
