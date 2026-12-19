@@ -762,26 +762,32 @@ input::placeholder {
 }
 
 /* Leyenda debajo del mapa: siempre visible y sin invadir la cartografía. */
+/* Una sola fila. En pantallas chicas se desplaza horizontalmente. */
 .mapa-leyenda {
     grid-column: 1 / -1;
+    min-width: 0;
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     align-items: center;
-    justify-content: center;
-    gap: 9px 20px;
+    justify-content: safe center;
+    gap: 16px;
     margin: 0;
-    padding: 12px 16px;
+    padding: 8px 12px;
     list-style: none;
+    overflow-x: auto;
+    white-space: nowrap;
     border-top: 1px solid var(--borde);
     background: var(--panel);
     color: var(--texto);
     font-size: 12px;
+    scrollbar-width: thin;
 }
 
 .mapa-leyenda li {
     display: inline-flex;
+    flex: 0 0 auto;
     align-items: center;
-    gap: 7px;
+    gap: 6px;
 }
 
 .punto-leyenda {
