@@ -10,6 +10,63 @@
     <title>Guía de Formativas 2027 | VillaTV</title>
     <link rel="stylesheet" href="aspirantes-estilo.css">
     <script defer src="aspirantes-app.js"></script>
+
+    <!-- Estilos del aviso editorial. Se mantienen aquí para actualizar solo este HTML. -->
+    <style>
+        .nota-editorial {
+            margin: 16px 0 24px;
+            padding: 14px 18px;
+            background: var(--panel, #1b1d21);
+            border: 1px solid var(--borde, #35373d);
+            border-radius: var(--radio, 14px);
+            color: var(--secundario, #a9adb5);
+            font-size: 13px;
+            line-height: 1.55;
+        }
+
+        .nota-editorial-cabecera {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 4px 16px;
+            margin-bottom: 6px;
+        }
+
+        .nota-editorial h2 {
+            margin: 0;
+            color: var(--texto, #f5f5f6);
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .nota-editorial p {
+            margin: 6px 0 0;
+        }
+
+        .nota-editorial strong {
+            color: var(--texto, #f5f5f6);
+            font-weight: 600;
+        }
+
+        .nota-editorial #fecha-datos {
+            margin: 0;
+            font-size: 11px;
+        }
+
+        .nota-editorial a {
+            color: var(--verde, #9ee1ab);
+            font-weight: 600;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        @media (max-width: 600px) {
+            .nota-editorial {
+                padding: 12px 14px;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -184,13 +241,26 @@
             </p>
         </section>
 
-        <!-- Nota editorial -->
-        <aside class="nota-editorial">
+        <!-- Información sobre la guía y contacto para correcciones -->
+        <aside class="nota-editorial" aria-labelledby="aviso-editorial-titulo">
+            <div class="nota-editorial-cabecera">
+                <h2 id="aviso-editorial-titulo">Sobre esta guía</h2>
+                <p id="fecha-datos"></p>
+            </div>
+
             <p>
-                VillaTV reúne información proporcionada por los clubes.
-                Confirmá cupos, horarios y requisitos directamente con cada institución.
+                VillaTV reúne principalmente información publicada por los clubes en sus redes
+                sociales. Parte de esta información se confirma directamente con sus referentes.
+                <strong>Confirmá siempre cupos, horarios y requisitos con el club</strong>
+                a través de las vías de contacto que proporcionamos en esta guía.
             </p>
-            <p id="fecha-datos"></p>
+
+            <p>
+                <strong>¿Sos coordinador o referente de un club?</strong>
+                Si detectás errores o información desactualizada, te pedimos que nos contactes
+                por <a href="https://wa.me/59899232188" target="_blank"
+                       rel="noopener noreferrer">WhatsApp</a> o Instagram.
+            </p>
         </aside>
     </main>
 
