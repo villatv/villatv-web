@@ -244,7 +244,7 @@ function estadoResultado(coincidencias) {
         return { clase: "consulta", texto: "Llamado a confirmar", prioridad: 2 };
     }
     if (coincidencias.some(r => r.categoria.estado === "Cerrado")) {
-        return { clase: "neutro", texto: "Llamado cerrado", prioridad: 3 };
+        return { clase: "cerrado", texto: "Llamado cerrado", prioridad: 3 };
     }
     return { clase: "neutro", texto: "Sin información", prioridad: 4 };
 }
@@ -283,7 +283,10 @@ function estadoCategoria(registro) {
     if (categoria.estado === "Por confirmar") {
         return { clase: "consulta", texto: "Por confirmar" };
     }
-    return { clase: "neutro", texto: categoria.estado };
+    if (categoria.estado === "Cerrado") {
+        return { clase: "cerrado", texto: "Cerrado" };
+    }
+    return { clase: "neutro", texto: "Sin información" };
 }
 
 function etiquetaEstado(estado) {
@@ -371,7 +374,8 @@ function renderizarLista() {
     const grupos = [
         { titulo: "Llamados abiertos", prioridades: [0] },
         { titulo: "Opciones a consultar", prioridades: [1, 2] },
-        { titulo: "Otros clubes", prioridades: [3, 4] }
+        { titulo: "Llamados cerrados", prioridades: [3] },
+        { titulo: "Sin información", prioridades: [4] }
     ];
 
     ID("lista-clubes").innerHTML = grupos.map(grupo => {
@@ -436,7 +440,7 @@ function abrirFicha(id) {
         </div>
     `;
     if (!ID("ficha-club").open) ID("ficha-club").showModal();
-    if (tieneMapa) iniciarMiniMapa(club);
+    if (tieneMapa) iniciarMiniMapa(club, resultado.estado);
 }
 
 /* 4. Mapas. Leaflet se comparte entre el mapa principal y el de la ficha. */
@@ -525,7 +529,15 @@ function cerrarMiniMapa() {
     }
 }
 
-async function iniciarMiniMapa(club) {
+// Una única paleta CSS mantiene sincronizados todos los puntos y la leyenda.
+function colorPunto(clase) {
+    const permitidas = ["abierto", "consulta", "cerrado", "neutro", "ubicacion-usuario"];
+    const estado = permitidas.includes(clase) ? clase : "neutro";
+    return getComputedStyle(document.documentElement)
+        .getPropertyValue("--punto-" + estado).trim();
+}
+
+async function iniciarMiniMapa(club, estado) {
     const token = estadoApp.fichaToken;
     try {
         const L = await cargarLeaflet();
@@ -550,7 +562,11 @@ async function iniciarMiniMapa(club) {
             }
         });
         L.circleMarker(posicion, {
-            radius: 10, color: "#fff", weight: 3, fillColor: "#cc3838", fillOpacity: 1
+            radius: 10,
+            color: "#fff",
+            weight: 3,
+            fillColor: colorPunto(estado.clase),
+            fillOpacity: 1
         }).addTo(mapa).bindTooltip(escapar(club.nombre), { direction: "top", offset: [0, -10] });
         requestAnimationFrame(() => {
             if (token === estadoApp.fichaToken && estadoApp.miniMapa === mapa) {
@@ -583,7 +599,7 @@ function renderizarListaMapa() {
             ${etiquetaEstado(estado)}
             <div class="mapa-categorias">${coincidencias.map(r => {
                 const estado = estadoCategoria(r);
-                return `<span class="chip ${estado.clase}">${escapar(
+                return `<span class="chip ${estado.clase}" title="${escapar(estado.texto)}">${escapar(
                     r.categoria.categoria === "General" ? "General · " + r.categoria.rama : r.categoria.categoria
                 )}</span>`;
             }).join("")}</div>
@@ -612,8 +628,7 @@ async function renderizarMapa() {
         for (const resultado of estadoApp.resultados) {
             const { club, estado } = resultado;
             if (!coordenadasValidas(club)) continue;
-            const color = estado.clase === "abierto" ? "#c43636"
-                : estado.clase === "consulta" ? "#bd852a" : "#676b74";
+            const color = colorPunto(estado.clase);
             const punto = L.circleMarker([club.lat, club.lon], {
                 radius: 9, color: "#fff", weight: 2, fillColor: color, fillOpacity: 1
             }).addTo(estadoApp.marcadores);
@@ -683,7 +698,11 @@ async function mostrarMiUbicacion() {
         const punto = [posicion.coords.latitude, posicion.coords.longitude];
         if (estadoApp.posicionUsuario) estadoApp.posicionUsuario.remove();
         estadoApp.posicionUsuario = L.circleMarker(punto, {
-            radius: 9, color: "#fff", weight: 2, fillColor: "#267dff", fillOpacity: 1
+            radius: 9,
+            color: "#fff",
+            weight: 2,
+            fillColor: colorPunto("ubicacion-usuario"),
+            fillOpacity: 1
         }).addTo(estadoApp.mapa).bindTooltip("Tu ubicación");
         estadoApp.mapa.setView(punto, 13);
         avisoMapa("");
@@ -841,5 +860,5 @@ if (typeof document !== "undefined") iniciar();
 
 // Exportaciones para pruebas de la lógica sin navegador.
 if (typeof module !== "undefined") module.exports = {
-    evaluarCategoria, buscarClubes, estadoResultado, contactosInstagram, datosEdad, rutaEscudo, codigoClub
+    evaluarCategoria, buscarClubes, estadoResultado, estadoCategoria, colorPunto, contactosInstagram, datosEdad, rutaEscudo, codigoClub
 };
