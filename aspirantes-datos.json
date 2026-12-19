@@ -19,16 +19,16 @@
                 },
                 {
                     "categoria": "U11 MIX",
-                    "estado": "Abierto",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
                     "categoria": "U12 MIX",
-                    "estado": "Abierto",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2015,
@@ -37,7 +37,7 @@
                 },
                 {
                     "categoria": "U14 M",
-                    "estado": "Abierto",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2013,
@@ -46,7 +46,7 @@
                 },
                 {
                     "categoria": "U16 M",
-                    "estado": "Abierto",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2011,
@@ -55,7 +55,7 @@
                 },
                 {
                     "categoria": "U18 M",
-                    "estado": "Abierto",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2009,
@@ -64,7 +64,7 @@
                 },
                 {
                     "categoria": "U20 M",
-                    "estado": "Abierto",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2007,
@@ -138,7 +138,7 @@
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -236,12 +236,23 @@
             "nombre": "Albatros",
             "categorias": [
                 {
+                    "categoria": "Escuelita",
+                    "estado": "Por confirmar",
+                    "registro_2026": false,
+                    "rama": "Mixta",
+                    "desde": null,
+                    "hasta": null,
+                    "edades_verificadas": true,
+                    "edad_min": null,
+                    "edad_max": null
+                },
+                {
                     "categoria": "U11 MIX",
                     "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -255,7 +266,7 @@
                 },
                 {
                     "categoria": "U14 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2013,
@@ -264,7 +275,7 @@
                 },
                 {
                     "categoria": "U16 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2011,
@@ -273,7 +284,7 @@
                 },
                 {
                     "categoria": "U18 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2009,
@@ -282,7 +293,7 @@
                 },
                 {
                     "categoria": "U20 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2007,
@@ -303,7 +314,7 @@
             "categorias": [
                 {
                     "categoria": "Escuelita",
-                    "estado": "Sin información",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": null,
@@ -314,16 +325,16 @@
                 },
                 {
                     "categoria": "U11 MIX",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
                     "categoria": "U12 MIX",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2015,
@@ -332,7 +343,7 @@
                 },
                 {
                     "categoria": "U14 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2013,
@@ -341,7 +352,7 @@
                 },
                 {
                     "categoria": "U16 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2011,
@@ -350,7 +361,7 @@
                 },
                 {
                     "categoria": "U18 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2009,
@@ -359,7 +370,7 @@
                 },
                 {
                     "categoria": "U20 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2007,
@@ -368,7 +379,7 @@
                 },
                 {
                     "categoria": "U12 F",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2015,
@@ -377,7 +388,7 @@
                 },
                 {
                     "categoria": "U14 F",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2013,
@@ -385,19 +396,29 @@
                     "edades_verificadas": true
                 },
                 {
-                    "categoria": "General",
-                    "rama": "Femenina",
+                    "categoria": "U16 F",
                     "estado": "Abierto",
+                    "registro_2026": false,
+                    "rama": "Femenina",
+                    "desde": 2011,
+                    "hasta": 2012,
+                    "edades_verificadas": true
+                },
+                {
+                    "categoria": "U19 F",
+                    "estado": "Abierto",
+                    "registro_2026": false,
+                    "rama": "Femenina",
                     "desde": 2008,
-                    "hasta": 2020,
-                    "edades_verificadas": true,
-                    "nota": "Convoca a chicas; anuncia U12 a U19 en 2027. Categoría concreta a consultar."
+                    "hasta": 2010,
+                    "edades_verificadas": true
                 }
             ],
             "barrio": "Palermo",
             "departamento": "Montevideo",
             "direccion": "Cebollatí 1434",
             "instagram": "https://www.instagram.com/formativas_atenas/",
+            "whatsapp": "59895727763",
             "lat": -34.913688,
             "lon": -56.184363
         },
@@ -411,7 +432,7 @@
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -473,16 +494,16 @@
             "categorias": [
                 {
                     "categoria": "U11 MIX",
-                    "estado": "Por confirmar",
+                    "estado": "Sin información",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
                     "categoria": "U12 MIX",
-                    "estado": "Por confirmar",
+                    "estado": "Sin información",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2015,
@@ -491,7 +512,7 @@
                 },
                 {
                     "categoria": "U14 M",
-                    "estado": "Por confirmar",
+                    "estado": "Sin información",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2013,
@@ -500,7 +521,7 @@
                 },
                 {
                     "categoria": "U16 M",
-                    "estado": "Por confirmar",
+                    "estado": "Sin información",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2011,
@@ -509,7 +530,7 @@
                 },
                 {
                     "categoria": "U18 M",
-                    "estado": "Por confirmar",
+                    "estado": "Sin información",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2009,
@@ -518,7 +539,7 @@
                 },
                 {
                     "categoria": "U20 M",
-                    "estado": "Por confirmar",
+                    "estado": "Sin información",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2007,
@@ -527,7 +548,7 @@
                 },
                 {
                     "categoria": "U12 F",
-                    "estado": "Por confirmar",
+                    "estado": "Sin información",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2015,
@@ -536,7 +557,7 @@
                 },
                 {
                     "categoria": "U14 F",
-                    "estado": "Por confirmar",
+                    "estado": "Sin información",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2013,
@@ -545,7 +566,7 @@
                 },
                 {
                     "categoria": "U16 F",
-                    "estado": "Por confirmar",
+                    "estado": "Sin información",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2011,
@@ -554,7 +575,7 @@
                 },
                 {
                     "categoria": "U19 F",
-                    "estado": "Por confirmar",
+                    "estado": "Sin información",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2008,
@@ -581,7 +602,7 @@
                     "desde": null,
                     "hasta": null,
                     "edades_verificadas": true,
-                    "edad_min": 9,
+                    "edad_min": null,
                     "edad_max": null
                 },
                 {
@@ -590,7 +611,7 @@
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -688,17 +709,28 @@
             "nombre": "Capitol",
             "categorias": [
                 {
+                    "categoria": "Escuelita",
+                    "estado": "Abierto",
+                    "registro_2026": false,
+                    "rama": "Mixta",
+                    "desde": null,
+                    "hasta": null,
+                    "edades_verificadas": true,
+                    "edad_min": 6,
+                    "edad_max": null
+                },
+                {
                     "categoria": "U11 MIX",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
                     "categoria": "U12 MIX",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2015,
@@ -707,7 +739,7 @@
                 },
                 {
                     "categoria": "U14 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2013,
@@ -716,7 +748,7 @@
                 },
                 {
                     "categoria": "U16 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2011,
@@ -725,7 +757,7 @@
                 },
                 {
                     "categoria": "U18 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2009,
@@ -734,7 +766,7 @@
                 },
                 {
                     "categoria": "U20 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2007,
@@ -746,6 +778,7 @@
             "departamento": "Montevideo",
             "direccion": "Arquímedes 1170",
             "instagram": "https://www.instagram.com/cscapitol/",
+            "whatsapp": "59899120082",
             "lat": -34.869978,
             "lon": -56.197595
         },
@@ -759,7 +792,7 @@
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -834,7 +867,7 @@
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -896,7 +929,7 @@
             "categorias": [
                 {
                     "categoria": "Escuelita",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": null,
@@ -911,7 +944,7 @@
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -1011,7 +1044,7 @@
             "categorias": [
                 {
                     "categoria": "Escuelita",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": null,
@@ -1026,7 +1059,7 @@
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -1117,6 +1150,7 @@
             "instagram": "https://www.instagram.com/dscformativas/",
             "instagram_femenino": "https://www.instagram.com/dsc.basquetfeme/",
             "web": "https://docs.google.com/forms/d/e/1FAIpQLScQw6a98ybTYaZCN75SlYHeHne6aEDe3kmTUOufTUVHFd2Prw/viewform?vc=0&c=0&w=1&flr=0",
+            "whatsapp": "59891302534",
             "lat": -34.916215,
             "lon": -56.1578
         },
@@ -1126,16 +1160,16 @@
             "categorias": [
                 {
                     "categoria": "U11 MIX",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
                     "categoria": "U12 MIX",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2015,
@@ -1219,6 +1253,7 @@
             "departamento": "Montevideo",
             "direccion": "José Belloni 3283",
             "instagram": "https://www.instagram.com/defensores_de_maronas_oficial/",
+            "whatsapp": "59896437007",
             "lat": -34.846905,
             "lon": -56.134845
         },
@@ -1228,7 +1263,7 @@
             "categorias": [
                 {
                     "categoria": "Escuelita",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": null,
@@ -1243,7 +1278,7 @@
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -1296,6 +1331,7 @@
             "departamento": "Montevideo",
             "direccion": "Vilardebo 1931",
             "instagram": "https://www.instagram.com/goesformativas/",
+            "whatsapp": "59898010434",
             "lat": -34.879105,
             "lon": -56.177621
         },
@@ -1304,17 +1340,28 @@
             "nombre": "Hebraica y Macabi",
             "categorias": [
                 {
+                    "categoria": "Escuelita",
+                    "estado": "Abierto",
+                    "registro_2026": false,
+                    "rama": "Mixta",
+                    "desde": null,
+                    "hasta": null,
+                    "edades_verificadas": true,
+                    "edad_min": 6,
+                    "edad_max": null
+                },
+                {
                     "categoria": "U11 MIX",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
                     "categoria": "U12 MIX",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2015,
@@ -1323,7 +1370,7 @@
                 },
                 {
                     "categoria": "U14 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2013,
@@ -1332,7 +1379,7 @@
                 },
                 {
                     "categoria": "U16 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2011,
@@ -1341,7 +1388,7 @@
                 },
                 {
                     "categoria": "U18 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2009,
@@ -1350,7 +1397,7 @@
                 },
                 {
                     "categoria": "U20 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2007,
@@ -1362,6 +1409,7 @@
             "departamento": "Montevideo",
             "direccion": "Camacuá 623",
             "instagram": "https://www.instagram.com/formativashebraicamacabi/",
+            "whatsapp": "59895939826",
             "lat": -34.909508,
             "lon": -56.200978
         },
@@ -1371,16 +1419,16 @@
             "categorias": [
                 {
                     "categoria": "U11 MIX",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
                     "categoria": "U12 MIX",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2015,
@@ -1389,7 +1437,7 @@
                 },
                 {
                     "categoria": "U14 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2013,
@@ -1398,7 +1446,7 @@
                 },
                 {
                     "categoria": "U16 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2011,
@@ -1407,7 +1455,7 @@
                 },
                 {
                     "categoria": "U18 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2009,
@@ -1416,7 +1464,7 @@
                 },
                 {
                     "categoria": "U20 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2007,
@@ -1425,7 +1473,7 @@
                 },
                 {
                     "categoria": "U12 F",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2015,
@@ -1434,7 +1482,7 @@
                 },
                 {
                     "categoria": "U14 F",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2013,
@@ -1443,7 +1491,7 @@
                 },
                 {
                     "categoria": "U16 F",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2011,
@@ -1452,7 +1500,7 @@
                 },
                 {
                     "categoria": "U19 F",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2008,
@@ -1464,6 +1512,7 @@
             "departamento": "Canelones",
             "direccion": "Lavalleja y Wilson Ferreira Aldunate",
             "instagram": "https://www.instagram.com/juventud.basket/",
+            "whatsapp": "59891448936",
             "lat": -34.724391,
             "lon": -56.21714
         },
@@ -1473,7 +1522,7 @@
             "categorias": [
                 {
                     "categoria": "Escuelita",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": null,
@@ -1488,7 +1537,7 @@
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -1587,7 +1636,7 @@
             "categorias": [
                 {
                     "categoria": "Escuelita",
-                    "estado": "Sin información",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": null,
@@ -1598,16 +1647,16 @@
                 },
                 {
                     "categoria": "U11 MIX",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
                     "categoria": "U12 MIX",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2015,
@@ -1616,7 +1665,7 @@
                 },
                 {
                     "categoria": "U14 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2013,
@@ -1625,7 +1674,7 @@
                 },
                 {
                     "categoria": "U16 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2011,
@@ -1634,7 +1683,7 @@
                 },
                 {
                     "categoria": "U18 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2009,
@@ -1643,7 +1692,7 @@
                 },
                 {
                     "categoria": "U20 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2007,
@@ -1652,7 +1701,7 @@
                 },
                 {
                     "categoria": "U12 F",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2015,
@@ -1661,7 +1710,7 @@
                 },
                 {
                     "categoria": "U14 F",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2013,
@@ -1670,7 +1719,7 @@
                 },
                 {
                     "categoria": "U16 F",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2011,
@@ -1679,7 +1728,7 @@
                 },
                 {
                     "categoria": "U19 F",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2008,
@@ -1691,6 +1740,7 @@
             "departamento": "Montevideo",
             "direccion": "Francisco Simon 2318",
             "instagram": "https://www.instagram.com/larranagacs/",
+            "web": "https://www.clublarra.com/socio-formativas",
             "lat": -34.884973,
             "lon": -56.148484
         },
@@ -1700,7 +1750,7 @@
             "categorias": [
                 {
                     "categoria": "Escuelita",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": null,
@@ -1715,7 +1765,7 @@
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -1813,12 +1863,23 @@
             "nombre": "Layva",
             "categorias": [
                 {
+                    "categoria": "Escuelita",
+                    "estado": "Abierto",
+                    "registro_2026": false,
+                    "rama": "Mixta",
+                    "desde": null,
+                    "hasta": null,
+                    "edades_verificadas": true,
+                    "edad_min": 5,
+                    "edad_max": null
+                },
+                {
                     "categoria": "U11 MIX",
                     "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -1881,7 +1942,7 @@
             "categorias": [
                 {
                     "categoria": "Escuelita",
-                    "estado": "Sin información",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": null,
@@ -1896,7 +1957,7 @@
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -1985,6 +2046,7 @@
             "departamento": "Montevideo",
             "direccion": "Av. Enrique Legrand 5163",
             "instagram": "https://www.instagram.com/clubmalvin_basket/",
+            "whatsapp": "59898444324",
             "lat": -34.89072,
             "lon": -56.096728
         },
@@ -2005,11 +2067,11 @@
                 },
                 {
                     "categoria": "U11 MIX",
-                    "estado": "Abierto",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -2108,15 +2170,14 @@
             "categorias": [
                 {
                     "categoria": "Escuelita",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
-                    "rama": "Sin confirmar",
+                    "rama": "Mixta",
                     "desde": null,
                     "hasta": null,
                     "edades_verificadas": true,
                     "edad_min": 5,
-                    "edad_max": null,
-                    "nota": "Escuelita gratuita."
+                    "edad_max": null
                 },
                 {
                     "categoria": "U11 MIX",
@@ -2124,7 +2185,7 @@
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -2187,7 +2248,7 @@
             "categorias": [
                 {
                     "categoria": "Escuelita",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": null,
@@ -2202,7 +2263,7 @@
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -2276,16 +2337,16 @@
                 },
                 {
                     "categoria": "U11 MIX",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
                     "categoria": "U12 MIX",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2015,
@@ -2294,7 +2355,7 @@
                 },
                 {
                     "categoria": "U14 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2013,
@@ -2327,15 +2388,6 @@
                     "desde": 2007,
                     "hasta": 2008,
                     "edades_verificadas": true
-                },
-                {
-                    "categoria": "General",
-                    "rama": "Sin confirmar",
-                    "estado": "Abierto",
-                    "desde": 2013,
-                    "hasta": 2017,
-                    "edades_verificadas": true,
-                    "nota": "Generaciones convocadas; rama y categoría a consultar."
                 }
             ],
             "barrio": "La Blanqueada",
@@ -2343,6 +2395,7 @@
             "direccion": "Comandante Braga 2663",
             "instagram": "https://www.instagram.com/formativasnacionalbasket/",
             "web": "https://docs.google.com/forms/d/e/1FAIpQLSdromkROVn4Qd88a0pbD4wOBcETcwX1CC3GsLamw0TOePhc2w/viewform",
+            "whatsapp": "59892574398",
             "lat": -34.886098,
             "lon": -56.159713
         },
@@ -2367,7 +2420,7 @@
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -2417,7 +2470,7 @@
                 },
                 {
                     "categoria": "U12 F",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2015,
@@ -2426,7 +2479,7 @@
                 },
                 {
                     "categoria": "U14 F",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2013,
@@ -2456,6 +2509,7 @@
             "departamento": "Montevideo",
             "direccion": "Rambla República de México 5840",
             "instagram": "https://www.instagram.com/nauticobasket/",
+            "whatsapp_femenino": "59899187834",
             "lat": -34.899011,
             "lon": -56.071283
         },
@@ -2465,7 +2519,7 @@
             "categorias": [
                 {
                     "categoria": "Escuelita",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": null,
@@ -2480,7 +2534,7 @@
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -2512,7 +2566,7 @@
                 },
                 {
                     "categoria": "U18 M",
-                    "estado": "Abierto",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2009,
@@ -2521,7 +2575,7 @@
                 },
                 {
                     "categoria": "U20 M",
-                    "estado": "Abierto",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2007,
@@ -2554,16 +2608,16 @@
                 },
                 {
                     "categoria": "U11 MIX",
-                    "estado": "Abierto",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
                     "categoria": "U12 MIX",
-                    "estado": "Abierto",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2015,
@@ -2572,7 +2626,7 @@
                 },
                 {
                     "categoria": "U14 M",
-                    "estado": "Abierto",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2013,
@@ -2581,7 +2635,7 @@
                 },
                 {
                     "categoria": "U16 M",
-                    "estado": "Abierto",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2011,
@@ -2590,7 +2644,7 @@
                 },
                 {
                     "categoria": "U18 M",
-                    "estado": "Abierto",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2009,
@@ -2599,7 +2653,7 @@
                 },
                 {
                     "categoria": "U20 M",
-                    "estado": "Abierto",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2007,
@@ -2648,6 +2702,7 @@
             "direccion": "Av. Millan 2843",
             "instagram": "https://www.instagram.com/olivolmundialformativas/",
             "whatsapp": "59899638305",
+            "whatsapp_femenino": "59895782316",
             "lat": -34.874426,
             "lon": -56.188648
         },
@@ -2668,16 +2723,16 @@
                 },
                 {
                     "categoria": "U11 MIX",
-                    "estado": "Abierto",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
                     "categoria": "U12 MIX",
-                    "estado": "Abierto",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2015,
@@ -2686,7 +2741,7 @@
                 },
                 {
                     "categoria": "U14 M",
-                    "estado": "Abierto",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2013,
@@ -2695,7 +2750,7 @@
                 },
                 {
                     "categoria": "U16 M",
-                    "estado": "Abierto",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2011,
@@ -2704,7 +2759,7 @@
                 },
                 {
                     "categoria": "U18 M",
-                    "estado": "Abierto",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2009,
@@ -2713,7 +2768,7 @@
                 },
                 {
                     "categoria": "U20 M",
-                    "estado": "Abierto",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2007,
@@ -2722,7 +2777,7 @@
                 },
                 {
                     "categoria": "U12 F",
-                    "estado": "Abierto",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2015,
@@ -2731,7 +2786,7 @@
                 },
                 {
                     "categoria": "U14 F",
-                    "estado": "Abierto",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2013,
@@ -2740,7 +2795,7 @@
                 },
                 {
                     "categoria": "U16 F",
-                    "estado": "Abierto",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2011,
@@ -2749,7 +2804,7 @@
                 },
                 {
                     "categoria": "U19 F",
-                    "estado": "Abierto",
+                    "estado": "Por confirmar",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2008,
@@ -2774,7 +2829,7 @@
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -2863,14 +2918,14 @@
             "categorias": [
                 {
                     "categoria": "Escuelita",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": null,
                     "hasta": null,
                     "edades_verificadas": true,
                     "edad_min": 5,
-                    "edad_max": null
+                    "edad_max": 9
                 },
                 {
                     "categoria": "U11 MIX",
@@ -2878,7 +2933,7 @@
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -2967,6 +3022,7 @@
             "departamento": "Montevideo",
             "direccion": "San Fructuoso 1350",
             "instagram": "https://www.instagram.com/club_reducto_formativas/",
+            "whatsapp": "59899597675",
             "lat": -34.87839,
             "lon": -56.189712
         },
@@ -2976,7 +3032,7 @@
             "categorias": [
                 {
                     "categoria": "Escuelita",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": null,
@@ -2991,7 +3047,7 @@
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -3058,7 +3114,7 @@
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -3160,7 +3216,7 @@
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -3222,7 +3278,7 @@
             "categorias": [
                 {
                     "categoria": "Escuelita",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": null,
@@ -3237,7 +3293,7 @@
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -3340,7 +3396,7 @@
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -3387,12 +3443,31 @@
                     "desde": 2007,
                     "hasta": 2008,
                     "edades_verificadas": true
+                },
+                {
+                    "categoria": "U12 F",
+                    "estado": "Abierto",
+                    "registro_2026": false,
+                    "rama": "Femenina",
+                    "desde": 2015,
+                    "hasta": 2016,
+                    "edades_verificadas": true
+                },
+                {
+                    "categoria": "U14 F",
+                    "estado": "Abierto",
+                    "registro_2026": false,
+                    "rama": "Femenina",
+                    "desde": 2013,
+                    "hasta": 2014,
+                    "edades_verificadas": true
                 }
             ],
             "barrio": "Pocitos",
             "departamento": "Montevideo",
             "direccion": "Alejandro Chucarro 1031",
             "instagram": "https://www.instagram.com/formativastrouville/",
+            "whatsapp": "59899254522",
             "lat": -34.912628,
             "lon": -56.149426
         },
@@ -3406,7 +3481,7 @@
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -3490,12 +3565,12 @@
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
                     "categoria": "U12 MIX",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2015,
@@ -3504,7 +3579,7 @@
                 },
                 {
                     "categoria": "U14 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2013,
@@ -3513,7 +3588,7 @@
                 },
                 {
                     "categoria": "U16 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2011,
@@ -3522,7 +3597,7 @@
                 },
                 {
                     "categoria": "U18 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2009,
@@ -3531,7 +3606,7 @@
                 },
                 {
                     "categoria": "U20 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2007,
@@ -3540,7 +3615,7 @@
                 },
                 {
                     "categoria": "U12 F",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2015,
@@ -3549,7 +3624,7 @@
                 },
                 {
                     "categoria": "U14 F",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2013,
@@ -3558,7 +3633,7 @@
                 },
                 {
                     "categoria": "U16 F",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2011,
@@ -3567,7 +3642,7 @@
                 },
                 {
                     "categoria": "U19 F",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2008,
@@ -3592,7 +3667,7 @@
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -3667,7 +3742,7 @@
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
@@ -3756,16 +3831,16 @@
             "categorias": [
                 {
                     "categoria": "U11 MIX",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
                     "categoria": "U12 MIX",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2015,
@@ -3819,7 +3894,7 @@
                 },
                 {
                     "categoria": "U14 F",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2013,
@@ -3832,18 +3907,15 @@
                     "registro_2026": false,
                     "rama": "Femenina",
                     "desde": 2011,
-                    "hasta": 2013,
-                    "edades_verificadas": true,
-                    "horarios": "Lunes 16:00; Jueves 18:00; Viernes 17:00",
-                    "nota": "Ya se puede comenzar a entrenar.",
-                    "whatsapp1": "59895746001",
-                    "whatsapp2": "59892934924"
+                    "hasta": 2012,
+                    "edades_verificadas": true
                 }
             ],
             "barrio": "Palermo",
             "departamento": "Montevideo",
             "direccion": "Emilio Frugoni 924",
             "instagram": "https://www.instagram.com/welcomeformativas/",
+            "whatsapp": "59895746001",
             "lat": -34.91251,
             "lon": -56.174669
         },
@@ -3852,17 +3924,28 @@
             "nombre": "Yale",
             "categorias": [
                 {
+                    "categoria": "Escuelita",
+                    "estado": "Abierto",
+                    "registro_2026": false,
+                    "rama": "Mixta",
+                    "desde": null,
+                    "hasta": null,
+                    "edades_verificadas": true,
+                    "edad_min": 7,
+                    "edad_max": 9
+                },
+                {
                     "categoria": "U11 MIX",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2016,
-                    "hasta": 2017,
+                    "hasta": 2018,
                     "edades_verificadas": true
                 },
                 {
                     "categoria": "U12 MIX",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Mixta",
                     "desde": 2015,
@@ -3871,7 +3954,7 @@
                 },
                 {
                     "categoria": "U14 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2013,
@@ -3880,7 +3963,7 @@
                 },
                 {
                     "categoria": "U16 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2011,
@@ -3889,7 +3972,7 @@
                 },
                 {
                     "categoria": "U18 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2009,
@@ -3898,7 +3981,7 @@
                 },
                 {
                     "categoria": "U20 M",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Masculina",
                     "desde": 2007,
@@ -3907,7 +3990,7 @@
                 },
                 {
                     "categoria": "U12 F",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2015,
@@ -3916,7 +3999,7 @@
                 },
                 {
                     "categoria": "U14 F",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2013,
@@ -3925,7 +4008,7 @@
                 },
                 {
                     "categoria": "U16 F",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2011,
@@ -3934,7 +4017,7 @@
                 },
                 {
                     "categoria": "U19 F",
-                    "estado": "Por confirmar",
+                    "estado": "Abierto",
                     "registro_2026": true,
                     "rama": "Femenina",
                     "desde": 2008,
@@ -3946,6 +4029,7 @@
             "departamento": "Montevideo",
             "direccion": "Gustavo Gallinal 1989",
             "instagram": "https://www.instagram.com/clubatleticoyale/",
+            "whatsapp": "59899048115",
             "lat": -34.873223,
             "lon": -56.174319
         }
