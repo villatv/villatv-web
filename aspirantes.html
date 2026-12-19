@@ -1,7 +1,191 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Guía de Formativas 2027 | VillaTV</title><link rel="stylesheet" href="aspirantes-estilo.css"></head><body>
-<header><a href="https://villatv.uy/" class="brand">Villa<span>TV</span></a><a href="https://villatv.uy/">Inicio ↗</a></header>
-<main><div class="intro"><p class="eyebrow">BÁSQUETBOL FORMATIVO / 2027</p><h1>Encontrá tu próximo club.</h1><p>Buscá llamados a aspirantes por año de nacimiento y sexo.</p></div>
-<section class="filters" aria-label="Filtros"><div><label for="sexo">Sexo</label><select id="sexo"><option value="">Todos</option><option value="Mujer">Mujer</option><option value="Varón">Varón</option></select></div><div><label for="anio">Año de nacimiento</label><select id="anio"><option value="">Todos los años</option></select></div><div><label for="club">Club o barrio</label><input id="club" type="search" placeholder="Ej. Cordón"></div><div><label for="estado">Mostrar</label><select id="estado"><option value="abiertos">Llamados abiertos</option><option value="todos">Incluir pendientes</option></select></div><button id="limpiar" class="secondary">Limpiar filtros</button></section>
-<section class="summary"><div id="count" aria-live="polite">Cargando...</div><span id="published"></span></section>
-<div id="results"></div><p class="footnote">VillaTV centraliza información de los clubes. Confirmá cupos, horarios y condiciones directamente con cada institución. Los rangos orientativos no constituyen una confirmación de ingreso.</p></main>
-<footer>© VillaTV 2027 · Montevideo, Uruguay</footer><script src="aspirantes-app.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+          content="Encontrá clubes de básquetbol formativo y llamados a aspirantes en Uruguay.">
+    <meta name="theme-color" content="#151619">
+
+    <title>Guía de Formativas 2027 | VillaTV</title>
+    <link rel="stylesheet" href="aspirantes-estilo.css?v=2.2.2">
+    <script defer src="aspirantes-app.js?v=2.2.2"></script>
+</head>
+
+<body>
+    <!-- Navegación principal -->
+    <header class="site-header">
+        <div class="contenedor header-inner">
+            <a class="marca" href="https://villatv.uy/" aria-label="VillaTV, inicio">
+                <img src="logo.png" alt="VillaTV" class="logo-villa" hidden>
+                <span class="marca-texto">Villa<span>TV</span></span>
+            </a>
+
+            <nav aria-label="Navegación principal">
+                <a href="https://villatv.uy/">Inicio</a>
+                <a href="https://www.youtube.com/@VillaTV_uy"
+                   target="_blank" rel="noopener noreferrer">YouTube</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor">
+        <!-- Introducción -->
+        <section class="portada">
+            <div class="portada-contenido">
+                <p class="temporada">GUÍA DE FORMATIVAS <span>2027</span></p>
+                <h1>Encontrá tu próximo club<span>.</span></h1>
+                <p class="bajada">
+                    Consultá llamados a aspirantes y escuelitas de básquetbol
+                    de Montevideo y otros departamentos.
+                </p>
+            </div>
+
+            <div class="portada-estadisticas" aria-label="Datos de la guía">
+                <div>
+                    <strong id="total-clubes">–</strong>
+                    <span>Clubes registrados</span>
+                </div>
+                <div>
+                    <strong id="total-abiertos">–</strong>
+                    <span>Con llamados abiertos</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Filtros combinables -->
+        <section class="panel-filtros" aria-label="Buscar clubes">
+            <form id="form-filtros">
+                <div class="campos-filtro">
+                    <div class="campo">
+                        <label for="sexo">Sexo</label>
+                        <select id="sexo" name="sexo">
+                            <option value="">Todos</option>
+                            <option value="Mujer">Mujer</option>
+                            <option value="Varón">Varón</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="anio">Año de nacimiento</label>
+                        <select id="anio" name="anio">
+                            <option value="">Todos los años</option>
+                        </select>
+                    </div>
+
+                    <div class="campo campo-busqueda">
+                        <label for="buscar">Club, código o barrio</label>
+                        <input id="buscar" name="buscar" type="search"
+                               placeholder="Ej. COR, Villa Dolores">
+                    </div>
+
+                    <div class="campo">
+                        <label for="departamento">Departamento</label>
+                        <select id="departamento" name="departamento">
+                            <option value="">Todos</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="filtros-inferior">
+                    <div class="campo-estado">
+                        <label for="estado">Mostrar</label>
+                        <select id="estado" name="estado">
+                            <option value="abiertos">Llamados abiertos</option>
+                            <option value="pendientes">Llamados a confirmar</option>
+                            <option value="todos">Todos los clubes</option>
+                        </select>
+                    </div>
+
+                    <div class="acciones-filtro">
+                        <button type="button" id="limpiar" class="boton boton-secundario">
+                            Limpiar
+                        </button>
+                        <button type="submit" class="boton boton-rojo">
+                            <span aria-hidden="true" class="icono-buscar"></span>
+                            Buscar clubes
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </section>
+
+        <!-- Resultados y selector de vista -->
+        <section class="resultados" aria-label="Resultados">
+            <div class="resultados-cabecera">
+                <div>
+                    <h2 id="titulo-resultados">Clubes</h2>
+                    <p id="resumen-resultados" role="status" aria-live="polite">
+                        Cargando información…
+                    </p>
+                </div>
+
+                <div class="selector-vista" aria-label="Modo de visualización">
+                    <button id="vista-lista" class="opcion-vista activa"
+                            type="button" aria-pressed="true">
+                        <span aria-hidden="true" class="icono-cuadricula"></span>
+                        <span>
+                            <strong>Ver clubes</strong>
+                            <small>Listado de fichas</small>
+                        </span>
+                    </button>
+                    <button id="vista-mapa" class="opcion-vista"
+                            type="button" aria-pressed="false">
+                        <span aria-hidden="true" class="icono-pin"></span>
+                        <span>
+                            <strong>Explorar mapa</strong>
+                            <small>Ubicación de los clubes</small>
+                        </span>
+                    </button>
+                </div>
+            </div>
+
+            <div id="lista-clubes"></div>
+
+            <!-- El mapa no descarga recursos hasta que se selecciona esta vista. -->
+            <section id="panel-mapa" class="panel-mapa" hidden>
+                <div class="mapa-principal">
+                    <div id="mapa" aria-label="Mapa de clubes de básquetbol"></div>
+                    <button id="mi-ubicacion" class="boton mapa-ubicacion"
+                            type="button" aria-label="Centrar mapa en mi ubicación">
+                        <span aria-hidden="true" class="icono-ubicacion"></span>
+                        Mi ubicación
+                    </button>
+                </div>
+                <div class="mapa-lista" id="lista-mapa"></div>
+                <div id="aviso-mapa" class="aviso-mapa" role="status" hidden></div>
+            </section>
+
+            <p id="sin-resultados" class="mensaje-vacio" hidden>
+                No encontramos clubes con estos filtros. Probá otros criterios.
+            </p>
+        </section>
+
+        <!-- Nota editorial -->
+        <aside class="nota-editorial">
+            <p>
+                VillaTV reúne información proporcionada por los clubes.
+                Confirmá cupos, horarios y requisitos directamente con cada institución.
+            </p>
+            <p id="fecha-datos"></p>
+        </aside>
+    </main>
+
+    <!-- Ficha ampliada: una por club, creada al abrirla -->
+    <dialog id="ficha-club" aria-labelledby="ficha-titulo">
+        <div class="ficha-cabecera">
+            <div id="ficha-identidad"></div>
+            <button id="cerrar-ficha" class="cerrar-ficha"
+                    type="button" aria-label="Cerrar ficha">×</button>
+        </div>
+        <div id="ficha-contenido" class="ficha-contenido"></div>
+    </dialog>
+
+    <footer class="site-footer">
+        <div class="contenedor footer-inner">
+            <span>© 2027 VillaTV · Uruguay</span>
+            <a href="https://villatv.uy/">Volver a VillaTV</a>
+        </div>
+    </footer>
+</body>
+</html>
