@@ -18,6 +18,15 @@
     --verde-fondo: #21392a;
     --ambar: #ffce83;
     --ambar-fondo: #44351f;
+    --cerrado-texto: #ffb0b0;
+    --cerrado-fondo: #442529;
+
+    /* Los mismos colores se aplican en mapa, minimapa y leyenda. */
+    --punto-abierto: #269653;
+    --punto-consulta: #d49b28;
+    --punto-cerrado: #cc3838;
+    --punto-neutro: #737780;
+    --punto-ubicacion-usuario: #267dff;
     --radio: 14px;
     --ancho: 1180px;
 }
@@ -524,6 +533,12 @@ input::placeholder {
     color: var(--ambar);
 }
 
+.estado.cerrado {
+    background: var(--cerrado-fondo);
+    color: var(--cerrado-texto);
+    border-color: #784044;
+}
+
 .estado.neutro {
     background: #303239;
     color: #c9ccd3;
@@ -567,6 +582,12 @@ input::placeholder {
     border-color: #674d2d;
     color: var(--ambar);
     background: #342a20;
+}
+
+.chip.cerrado {
+    border-color: #784044;
+    color: var(--cerrado-texto);
+    background: var(--cerrado-fondo);
 }
 
 .chip.neutro {
@@ -738,6 +759,59 @@ input::placeholder {
 
 .mapa-item-acciones button {
     flex: 1;
+}
+
+/* Leyenda debajo del mapa: siempre visible y sin invadir la cartografía. */
+.mapa-leyenda {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 9px 20px;
+    margin: 0;
+    padding: 12px 16px;
+    list-style: none;
+    border-top: 1px solid var(--borde);
+    background: var(--panel);
+    color: var(--texto);
+    font-size: 12px;
+}
+
+.mapa-leyenda li {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.punto-leyenda {
+    display: inline-block;
+    width: 13px;
+    height: 13px;
+    flex: 0 0 13px;
+    border: 1px solid #e0e0e0;
+    border-radius: 50%;
+    background: var(--punto-neutro);
+}
+
+.punto-leyenda.abierto {
+    background: var(--punto-abierto);
+}
+
+.punto-leyenda.consulta {
+    background: var(--punto-consulta);
+}
+
+.punto-leyenda.cerrado {
+    background: var(--punto-cerrado);
+}
+
+.punto-leyenda.neutro {
+    background: var(--punto-neutro);
+}
+
+.punto-leyenda.ubicacion-usuario {
+    background: var(--punto-ubicacion-usuario);
 }
 
 .aviso-mapa {
