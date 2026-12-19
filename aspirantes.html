@@ -8,8 +8,8 @@
     <meta name="theme-color" content="#151619">
 
     <title>Guía de Formativas 2027 | VillaTV</title>
-    <link rel="stylesheet" href="aspirantes-estilo.css?v=2.3">
-    <script defer src="aspirantes-app.js?v=2.3"></script>
+    <link rel="stylesheet" href="aspirantes-estilo.css">
+    <script defer src="aspirantes-app.js"></script>
 </head>
 
 <body>
@@ -60,13 +60,13 @@
                         <label for="sexo">Sexo</label>
                         <select id="sexo" name="sexo">
                             <option value="">Todos</option>
-                            <option value="Mujer">Mujer</option>
-                            <option value="Varón">Varón</option>
+                            <option value="Masculino">Masculino</option>
+                            <option value="Femenino">Femenino</option>
                         </select>
                     </div>
 
                     <div class="campo">
-                        <label for="anio">Año de nacimiento</label>
+                        <label for="anio">Nacimiento</label>
                         <select id="anio" name="anio">
                             <option value="">Todos los años</option>
                         </select>
@@ -102,7 +102,7 @@
                         </button>
                         <button type="submit" class="boton boton-rojo">
                             <span aria-hidden="true" class="icono-buscar"></span>
-                            Buscar clubes
+                            Buscar
                         </button>
                     </div>
                 </div>
@@ -120,28 +120,28 @@
                 </div>
 
                 <div class="selector-vista" aria-label="Modo de visualización">
-                    <button id="vista-lista" class="opcion-vista activa"
+                    <button id="vista-mapa" class="opcion-vista activa"
                             type="button" aria-pressed="true">
-                        <span aria-hidden="true" class="icono-cuadricula"></span>
-                        <span>
-                            <strong>Ver clubes</strong>
-                            <small>Listado de fichas</small>
-                        </span>
-                    </button>
-                    <button id="vista-mapa" class="opcion-vista"
-                            type="button" aria-pressed="false">
                         <span aria-hidden="true" class="icono-pin"></span>
                         <span>
                             <strong>Explorar mapa</strong>
                             <small>Ubicación de los clubes</small>
                         </span>
                     </button>
+                    <button id="vista-lista" class="opcion-vista"
+                            type="button" aria-pressed="false">
+                        <span aria-hidden="true" class="icono-cuadricula"></span>
+                        <span>
+                            <strong>Ver clubes</strong>
+                            <small>Listado de fichas</small>
+                        </span>
+                    </button>
                 </div>
             </div>
 
-            <div id="lista-clubes"></div>
+            <div id="lista-clubes" hidden></div>
 
-            <!-- El mapa no descarga recursos hasta que se selecciona esta vista. -->
+            <!-- El mapa es la vista inicial; Leaflet se carga al mostrarlo. -->
             <section id="panel-mapa" class="panel-mapa" hidden>
                 <div class="mapa-principal">
                     <div id="mapa" aria-label="Mapa de clubes de básquetbol"></div>
@@ -161,7 +161,7 @@
                     </li>
                     <li>
                         <span class="punto-leyenda consulta" aria-hidden="true"></span>
-                        A confirmar / consultar
+                        <span title="Pendiente de confirmación o elegibilidad a consultar">A confirmar</span>
                     </li>
                     <li>
                         <span class="punto-leyenda cerrado" aria-hidden="true"></span>
