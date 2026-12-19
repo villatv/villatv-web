@@ -8,8 +8,8 @@
     <meta name="theme-color" content="#151619">
 
     <title>Guía de Formativas 2027 | VillaTV</title>
-    <link rel="stylesheet" href="aspirantes-estilo.css?v=2.2.2">
-    <script defer src="aspirantes-app.js?v=2.2.2"></script>
+    <link rel="stylesheet" href="aspirantes-estilo.css?v=2.3">
+    <script defer src="aspirantes-app.js?v=2.3"></script>
 </head>
 
 <body>
@@ -152,6 +152,30 @@
                     </button>
                 </div>
                 <div class="mapa-lista" id="lista-mapa"></div>
+
+                <!-- Leyenda de estados: no cubre los puntos ni la atribución del mapa. -->
+                <ul class="mapa-leyenda" aria-label="Significado de los colores del mapa">
+                    <li>
+                        <span class="punto-leyenda abierto" aria-hidden="true"></span>
+                        Abierto
+                    </li>
+                    <li>
+                        <span class="punto-leyenda consulta" aria-hidden="true"></span>
+                        A confirmar / consultar
+                    </li>
+                    <li>
+                        <span class="punto-leyenda cerrado" aria-hidden="true"></span>
+                        Cerrado
+                    </li>
+                    <li>
+                        <span class="punto-leyenda neutro" aria-hidden="true"></span>
+                        Sin información
+                    </li>
+                    <li>
+                        <span class="punto-leyenda ubicacion-usuario" aria-hidden="true"></span>
+                        Mi ubicación
+                    </li>
+                </ul>
                 <div id="aviso-mapa" class="aviso-mapa" role="status" hidden></div>
             </section>
 
